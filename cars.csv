@@ -1,0 +1,2395 @@
+Year;Make;Model;Category;Price;Terrain_abilities;Comfort;Max_speed
+2018;Acura;Integra;Hatchback, Sedan;75000;1;6;240
+2019;Acura;Integra;Hatchback, Sedan;80000;1;6;240
+2021;Acura;Integra;Sedan, Hatchback;95000;1;6;240
+2024;Acura;Integra;Sedan, Hatchback;100000;1;6;240
+2020;Acura;MDX;SUV;474368;2;7;250
+2021;Acura;MDX;SUV;85000;2;7;250
+2022;Acura;MDX;SUV;95000;2;7;250
+2023;Acura;MDX;SUV;110000;2;7;250
+2024;Acura;MDX;SUV;150000;2;7;250
+2025;Acura;MDX;SUV;160000;2;7;250
+2001;Acura;NSX;Coupe, Convertible;80000;1;6;290
+2002;Acura;NSX;Coupe;95000;1;5;290
+2003;Acura;NSX;Coupe;120000;1;5;290
+2004;Acura;NSX;Coupe;150000;1;5;290
+2006;Acura;NSX;Coupe;170000;1;5;290
+2008;Acura;NSX;Coupe;180000;1;5;290
+2010;Acura;NSX;Coupe;190000;1;5;310
+2018;Acura;NSX;Coupe;390000;1;5;310
+2019;Acura;NSX;Coupe;410000;1;5;310
+2020;Acura;NSX;Coupe;420000;1;5;310
+2021;Acura;NSX;Coupe;450000;1;5;310
+2022;Acura;NSX;Coupe, Convertible;480000;1;6;310
+2023;Acura;NSX;Coupe, Convertible;520000;1;6;310
+2025;Acura;NSX;Coupe, Convertible;590000;1;6;310
+2011;Acura;RDX;SUV;35000;3;5;210
+2013;Acura;RDX;SUV;50000;3;5;210
+2015;Acura;RDX;SUV;65000;3;5;210
+2016;Acura;RDX;SUV;70000;3;5;210
+2018;Acura;RDX;SUV;90000;3;6;210
+2020;Acura;RDX;SUV;120000;3;7;210
+2023;Acura;RDX;SUV;130000;3;1;210
+2024;Acura;RDX;SUV;140000;3;9;210
+2025;Acura;RDX;SUV;150000;3;9;210
+2006;Alfa Romeo;159;Sedan;6000;2;5;200
+2007;Alfa Romeo;159;Sedan;7000;2;5;200
+2008;Alfa Romeo;159;Sedan;12000;2;5;200
+2009;Alfa Romeo;159;Sedan;16000;2;5;200
+2010;Alfa Romeo;159;Sedan;19000;2;5;200
+2011;Alfa Romeo;159;Sedan;21000;2;5;200
+2016;Alfa Romeo;4C Spider;Convertible;521914;1;4;320
+2016;Alfa Romeo;4C Spider;Convertible;582321;1;4;320
+2016;Alfa Romeo;Stelvio;SUV;50000;3;6;250
+2017;Alfa Romeo;Stelvio;SUV;55000;3;6;250
+2018;Alfa Romeo;Stelvio;SUV;65000;3;6;250
+2019;Alfa Romeo;Stelvio;SUV;75000;3;6;250
+2020;Alfa Romeo;Stelvio;SUV;90000;3;6;250
+2021;Alfa Romeo;Stelvio;SUV;100000;3;7;250
+2022;Alfa Romeo;Stelvio;SUV;150000;3;7;250
+2023;Alfa Romeo;Stelvio;SUV;180000;3;7;250
+2024;Alfa Romeo;Stelvio;SUV;210000;3;7;250
+2025;Alfa Romeo;Stelvio;SUV;270000;3;7;250
+2017;Aston Martin;DB11;Coupe;180000;3;9;315
+2020;Aston Martin;DB11;Coupe;280000;1;2;181
+2022;Aston Martin;DB11;Coupe;350000;4;2;272
+2024;Aston Martin;DB11;Coupe;450000;2;2;225
+2025;Aston Martin;DB11;Coupe;600000;2;4;178
+2006;Aston Martin;Vantage;Coupe, Convertible;140000;1;5;310
+2008;Aston Martin;Vantage;Coupe, Convertible;160000;1;5;310
+2010;Aston Martin;Vantage;Coupe;180000;1;5;320
+2012;Aston Martin;Vantage;Coupe;200000;1;5;320
+2015;Aston Martin;Vantage;Coupe;220000;1;5;320
+2018;Aston Martin;Vantage;Coupe;250000;1;5;330
+2021;Aston Martin;Vantage;Coupe, Convertible;280000;1;5;330
+2022;Aston Martin;Vantage;Coupe, Convertible;300000;1;5;330
+2023;Aston Martin;Vantage;Coupe, Convertible;320000;1;5;330
+2003;Audi;A3;Wagon;6000;2;8;190
+2004;Audi;A3;Wagon;7000;2;6;190
+2005;Audi;A3;Sedan, Convertible;8000;2;5;190
+2006;Audi;A3;Sedan, Convertible;9000;2;9;190
+2007;Audi;A3;Sedan, Convertible;10000;2;4;200
+2008;Audi;A3;Convertible, Sedan;11000;2;8;200
+2009;Audi;A3;Convertible, Sedan;14000;2;5;210
+2010;Audi;A3;Wagon;20000;2;5;210
+2011;Audi;A3;Wagon;24000;2;8;210
+2012;Audi;A3;Wagon;26000;2;6;210
+2014;Audi;A3;Sedan, Convertible;30000;2;5;210
+2016;Audi;A3;Sedan, Convertible;50000;2;9;210
+2018;Audi;A3;Sedan, Convertible;80000;2;4;210
+2020;Audi;A3;Convertible, Sedan;90000;2;8;210
+2022;Audi;A3;Convertible, Sedan;105000;2;5;210
+2024;Audi;A3;Wagon;120000;2;5;210
+2000;Audi;A4;Sedan;6500;3;2;190
+2005;Audi;A4;Sedan;19000;3;2;200
+2008;Audi;A4;Sedan, Wagon;22000;3;3;200
+2011;Audi;A4;Sedan;30000;3;2;210
+2015;Audi;A4;Sedan;40000;3;2;210
+2017;Audi;A4;Sedan, Wagon;50000;3;3;210
+2018;Audi;A4;Sedan;60000;3;2;210
+2019;Audi;A4;Sedan;70000;3;2;210
+2020;Audi;A4;Sedan, Wagon;80000;3;3;220
+2021;Audi;A4;Sedan;90000;3;2;260
+2022;Audi;A4;Sedan;100000;3;2;260
+2009;Audi;A4 Allroad;Sedan, Wagon;10000;3;3;250
+2010;Audi;A4 Allroad;Sedan, Wagon;20000;3;3;250
+2011;Audi;A4 Allroad;Sedan, Wagon;40000;3;3;250
+2012;Audi;A4 Allroad;Sedan, Wagon;60000;3;3;250
+2015;Audi;A4 Allroad;Sedan, Wagon;80000;3;3;250
+2017;Audi;A4 Allroad;Sedan, Wagon;100000;3;3;250
+2019;Audi;A4 Allroad;Sedan, Wagon;120000;3;3;250
+2021;Audi;A4 Allroad;Sedan, Wagon;150000;3;3;250
+1012;Audi;A6;Wagon, Sedan;40000;2;7;240
+2003;Audi;A6;Wagon, Sedan;8000;2;7;200
+2005;Audi;A6;Wagon, Sedan;11000;2;7;200
+2007;Audi;A6;Wagon, Sedan;15000;2;7;210
+2008;Audi;A6;Wagon, Sedan;20000;2;7;220
+2009;Audi;A6;Wagon, Sedan;25000;2;7;220
+2010;Audi;A6;Wagon, Sedan;30000;2;7;220
+2014;Audi;A6;Wagon, Sedan;45000;2;7;240
+2016;Audi;A6;Wagon, Sedan;70000;2;7;240
+2017;Audi;A6;Wagon, Sedan;80000;2;7;240
+2003;Audi;A8;Sedan;15000;2;9;220
+2007;Audi;A8;Sedan;25000;2;9;220
+2009;Audi;A8;Sedan;35000;2;9;230
+2011;Audi;A8;Sedan;80000;2;9;240
+2012;Audi;A8;Sedan;100000;2;9;250
+2015;Audi;A8;Sedan;140000;2;9;250
+2018;Audi;A8;Sedan;220000;2;9;250
+2020;Audi;A8;Sedan;280000;2;9;250
+2022;Audi;A8;Sedan;320000;2;9;250
+2023;Audi;A8;Sedan;350000;2;9;250
+2024;Audi;A8;Sedan;380000;2;9;250
+2025;Audi;A8;Sedan;410000;2;9;300
+2005;Audi;Q7;SUV;30000;3;8;220
+2007;Audi;Q7;SUV;40000;3;9;220
+2009;Audi;Q7;SUV;50000;3;8;220
+2010;Audi;Q7;SUV;55000;3;9;230
+2011;Audi;Q7;SUV;65000;3;8;240
+2012;Audi;Q7;SUV;70000;3;9;250
+2014;Audi;Q7;SUV;75000;3;8;250
+2015;Audi;Q7;SUV;80000;3;9;250
+2016;Audi;Q7;SUV;95000;3;8;250
+2017;Audi;Q7;SUV;110000;3;9;250
+2018;Audi;Q7;SUV;140000;3;8;250
+2019;Audi;Q7;SUV;150000;3;9;250
+2020;Audi;Q7;SUV;190000;3;8;270
+2022;Audi;Q7;SUV;220000;3;9;270
+2023;Audi;Q7;SUV;250000;3;8;280
+2009;Audi;S3;Sedan;40000;1;6;220
+2010;Audi;S3;Sedan;45000;1;6;220
+2011;Audi;S3;Sedan;70000;1;7;235
+2012;Audi;S3;Sedan;90000;1;7;240
+2013;Audi;S3;Sedan;100000;1;7;250
+2014;Audi;S3;Sedan;110000;1;7;250
+2015;Audi;S3;Sedan;120000;1;7;250
+2016;Audi;S3;Sedan;130000;1;8;250
+2017;Audi;S3;Sedan;140000;1;7;250
+2018;Audi;S3;Sedan;150000;1;8;250
+2019;Audi;S3;Sedan;160000;1;7;250
+2020;Audi;S3;Sedan;170000;1;8;250
+2021;Audi;S3;Sedan;180000;1;8;270
+2022;Audi;S3;Sedan;190000;1;7;270
+2023;Audi;S3;Sedan;200000;1;8;270
+2024;Audi;S3;Sedan;250000;1;9;270
+2007;Audi;S4;Sedan;25000;1;8;250
+2008;Audi;S4;Sedan;28000;1;8;250
+2009;Audi;S4;Sedan;30000;1;8;250
+2010;Audi;S4;Sedan;33000;1;8;250
+2011;Audi;S4;Sedan;40000;1;8;250
+2012;Audi;S4;Sedan;50000;1;8;250
+2014;Audi;S4;Sedan;60000;1;8;250
+2016;Audi;S4;Sedan;70000;1;8;250
+2018;Audi;S4;Sedan;80000;1;8;260
+2020;Audi;S4;Sedan;90000;1;8;260
+2022;Audi;S4;Sedan;120000;1;8;280
+2023;Audi;S4;Sedan;190000;1;8;280
+2013;Audi;S5;Sedan;80000;1;8;230
+2014;Audi;S5;Sedan;90000;1;8;230
+2015;Audi;S5;Sedan;100000;1;8;230
+2016;Audi;S5;Sedan;110000;1;8;250
+2017;Audi;S5;Sedan;120000;1;8;255
+2018;Audi;S5;Sedan;130000;1;8;260
+2019;Audi;S5;Sedan;140000;1;8;265
+2020;Audi;S5;Sedan;150000;1;8;270
+2021;Audi;S5;Sedan;160000;1;8;275
+2022;Audi;S5;Sedan;170000;1;8;280
+2023;Audi;S5;Sedan;180000;1;8;285
+2024;Audi;S5;Sedan;190000;1;8;290
+2015;Audi;TT;Convertible, Coupe;50000;1;7;300
+2016;Audi;TT;Coupe, Convertible;60000;1;7;300
+2017;Audi;TT;Coupe, Convertible;70000;1;7;300
+2018;Audi;TT;Coupe, Convertible;80000;1;7;300
+2019;Audi;TT;Coupe, Convertible;90000;1;7;310
+2020;Audi;TT;Coupe, Convertible;100000;1;7;310
+2021;Audi;TT;Coupe, Convertible;110000;1;7;310
+2022;Audi;TT;Coupe;120000;1;7;310
+2023;Audi;TT;Coupe;130000;1;7;310
+2017;Bentley;Bentayga;SUV;180000;3;10;225
+2019;Bentley;Bentayga;SUV;250000;3;10;287
+2021;Bentley;Bentayga;SUV;400000;3;10;225
+2022;Bentley;Bentayga;SUV;550000;3;10;225
+2023;Bentley;Bentayga;SUV;700000;3;10;287
+2024;Bentley;Bentayga;SUV;800000;3;10;225
+2017;Bentley;Continental;Coupe;120000;1;8;350
+2018;Bentley;Continental;Coupe;200000;1;8;350
+2019;Bentley;Continental;Coupe;300000;1;8;350
+2020;Bentley;Continental;Coupe;400000;1;8;350
+2021;Bentley;Continental;Coupe;500000;1;8;350
+2022;Bentley;Continental;Coupe;600000;1;8;350
+2023;Bentley;Continental;Coupe;700000;1;8;350
+2024;Bentley;Continental;Coupe;800000;1;8;350
+2019;BMW;4 Series;Coupe, Convertible;80000;1;6;310
+2019;BMW;4 Series;Convertible, Coupe;80000;1;7;320
+2002;BMW;5 Series;Sedan;60000;1;7;250
+2017;BMW;5 Series;Coupe;80000;1;7;300
+2018;BMW;5 Series;Sedan;110000;1;7;250
+2019;BMW;5 Series;Convertible, Sedan, Coupe;120000;2;7;250
+2025;BMW;5 Series;Sedan;250000;1;7;250
+2016;BMW;7 Series;Sedan;140000;1;9;250
+2021;BMW;7 Series;Hatchback, Coupe, Sedan, Convertible;250000;2;8;220
+2023;BMW;7 Series;Convertible;270000;1;8;250
+2001;BMW;8 Series;Coupe, Sedan, Wagon, Convertible;180000;2;8;220
+2014;BMW;8 Series;Sedan;200000;1;9;250
+2019;BMW;8 Series;Coupe, Convertible;320000;1;9;300
+2022;BMW;8 Series;Coupe, Hatchback, Convertible, Sedan;450000;2;9;220
+2025;BMW;8 Series;Convertible, Hatchback;510000;1;9;250
+2008;BMW;Alpina B7;Sedan;50000;1;10;330
+2025;BMW;Alpina B7;Sedan, Wagon, Convertible, Coupe;610000;1;10;230
+2018;BMW;i3;Sedan, Coupe, Convertible;70000;2;8;230
+2015;BMW;i8;SUV;230000;3;9;250
+2019;BMW;i8;SUV;290000;3;9;250
+2020;BMW;M2;SUV;13000;3;9;250
+2003;BMW;M3;Convertible;47376;1;7;250
+2017;BMW;M3;SUV;148000;3;5;250
+2019;BMW;M3;Convertible;155000;1;9;250
+2022;BMW;M3;Sedan;205000;1;3;310
+2001;BMW;M5;Sedan;22000;2;5;290
+2005;BMW;M5;SUV;35000;3;1;250
+2012;BMW;M5;SUV;65000;3;3;250
+2014;BMW;M5;Hatchback;75000;2;9;210
+2015;BMW;M5;SUV;80000;3;2;250
+2016;BMW;M5;Coupe, Convertible;85000;2;2;250
+2019;BMW;M5;SUV;140000;3;1;250
+2009;BMW;M6;Sedan, Wagon;85000;3;4;250
+2019;BMW;X1;Sedan;60000;2;6;250
+2022;BMW;X2;Sedan, Coupe;140000;1;5;250
+2018;BMW;X4;SUV;100000;3;9;250
+2006;BMW;X5;Coupe;22000;1;5;250
+2014;BMW;X5;Sedan;50000;2;2;250
+2017;BMW;X5;SUV;110000;3;2;190
+2018;BMW;X5;Coupe;150000;1;8;320
+2018;BMW;X5;Coupe, Convertible;155000;1;7;190
+2021;BMW;X5;Coupe;175000;1;3;250
+2015;BMW;X5 M;Coupe, Convertible;100000;1;7;250
+2025;BMW;X5 M;Sedan, Wagon;335000;1;1;250
+2020;BMW;X6;SUV;250000;3;6;250
+2025;BMW;X6;Sedan;440000;2;7;250
+1997;BMW;Z3;Coupe;45000;2;7;250
+1999;BMW;Z3;Coupe;55000;1;7;250
+2010;BMW;Z4;Coupe, Convertible;52000;1;7;210
+2025;BMW;Z4;Sedan;170000;2;7;230
+2025;BMW;Z4 M;Coupe, Convertible;370000;1;8;330
+2011;Ferrari;458 Italia;Coupe;490000;1;7;330
+2012;Ferrari;458 Italia;Coupe;540000;1;7;330
+2014;Ferrari;458 Italia;Coupe;670000;1;7;330
+2016;Ferrari;488 Spider;Coupe;500000;1;7;330
+2017;Ferrari;488 Spider;Convertible;600000;1;7;330
+2018;Ferrari;488 Spider;Convertible;750000;1;7;330
+2005;Ferrari;F430;Convertible, Coupe;400000;1;7;330
+2006;Ferrari;F430;Coupe, Convertible;510000;1;7;330
+2007;Ferrari;F430;Coupe, Convertible;625000;1;7;330
+2008;FIAT;500;Hatchback, Convertible;14000;2;4;150
+2009;FIAT;500;Hatchback;15000;2;4;150
+2010;FIAT;500;Hatchback;16000;2;4;150
+2011;FIAT;500;Hatchback;17000;2;4;150
+2012;FIAT;500;Hatchback;18000;2;4;150
+2013;FIAT;500;Hatchback;19000;2;4;150
+2014;FIAT;500;Hatchback;20000;2;4;150
+2015;FIAT;500;Hatchback;21000;2;4;150
+2016;FIAT;500;Hatchback;22000;2;4;150
+2017;FIAT;500;Hatchback;23000;2;4;150
+2018;FIAT;500;Hatchback;24000;2;4;150
+2019;FIAT;500;Hatchback;25000;2;4;150
+2017;FIAT;500L;Hatchback;30000;3;5;180
+2018;FIAT;500L;Hatchback;40000;3;5;180
+2019;FIAT;500L;Hatchback;50000;3;5;180
+2020;FIAT;500L;Hatchback;60000;3;5;180
+2015;FIAT;500X;SUV;35000;3;6;180
+2016;FIAT;500X;SUV;41000;3;6;180
+2017;FIAT;500X;SUV;47000;3;6;180
+2018;FIAT;500X;SUV;53000;3;6;180
+2019;FIAT;500X;SUV;55000;3;6;180
+2020;FIAT;500X;SUV;60000;3;6;180
+2021;FIAT;500X;SUV;63000;3;6;180
+2022;FIAT;500X;SUV;68000;3;6;180
+2004;Ford;C-MAX;Wagon;7000;2;5;170
+2005;Ford;C-MAX;Wagon;9500;2;5;170
+2006;Ford;C-MAX;Wagon;12000;2;5;170
+2007;Ford;C-MAX;Wagon;14500;2;5;170
+2008;Ford;C-MAX;Wagon;17000;2;5;170
+2009;Ford;C-MAX;Wagon;19500;2;6;190
+2010;Ford;C-MAX;Wagon;22000;2;6;190
+2011;Ford;C-MAX;Wagon;24500;2;6;190
+2012;Ford;C-MAX;Wagon;27000;2;6;190
+2013;Ford;C-MAX;Wagon;29500;2;6;190
+2014;Ford;C-MAX;Wagon;32000;2;6;190
+2015;Ford;C-MAX;Wagon;34500;2;6;190
+2016;Ford;C-MAX;Wagon;37000;2;6;190
+2017;Ford;C-MAX;Wagon;39500;2;6;190
+2018;Ford;C-MAX;Wagon;42000;2;6;190
+2019;Ford;C-MAX;Wagon;45000;2;6;190
+2011;Ford;Edge;SUV;50000;3;7;210
+2012;Ford;Edge;SUV;52000;3;7;210
+2013;Ford;Edge;SUV;54000;3;7;210
+2014;Ford;Edge;SUV;56000;3;7;210
+2015;Ford;Edge;SUV;58000;3;8;230
+2016;Ford;Edge;SUV;60000;3;8;230
+2017;Ford;Edge;SUV;62000;3;8;230
+2018;Ford;Edge;SUV;64000;3;8;230
+2019;Ford;Edge;SUV;66000;3;8;230
+2020;Ford;Edge;SUV;68000;3;8;230
+2021;Ford;Edge;SUV;75000;3;8;230
+2014;Ford;Escape;SUV;40000;1;6;130
+2015;Ford;Escape;SUV;45000;3;7;210
+2016;Ford;Escape;SUV;50000;3;7;210
+2017;Ford;Escape;SUV;55000;3;7;210
+2018;Ford;Escape;SUV;60000;3;7;210
+2019;Ford;Escape;SUV;65000;3;8;230
+2020;Ford;Escape;SUV;70000;3;8;230
+2021;Ford;Escape;SUV;75000;3;8;230
+2022;Ford;Escape;SUV;80000;3;8;230
+2023;Ford;Escape;SUV;85000;3;8;230
+2024;Ford;Escape;SUV;90000;3;8;230
+2025;Ford;Escape;SUV;95000;3;8;230
+2018;Ford;Expedition;SUV;100000;4;8;250
+2019;Ford;Expedition;SUV;107000;4;8;250
+2020;Ford;Expedition;SUV;114000;4;8;250
+2021;Ford;Expedition;SUV;121000;4;8;250
+2022;Ford;Expedition;SUV;128000;4;8;250
+2023;Ford;Expedition;SUV;135000;4;8;250
+2024;Ford;Expedition;SUV;150000;4;7;250
+2014;Ford;Explorer;SUV;22000;3;7;250
+2015;Ford;Explorer;SUV;34000;3;7;250
+2016;Ford;Explorer;SUV;46000;3;7;250
+2017;Ford;Explorer;SUV;58000;3;7;250
+2018;Ford;Explorer;SUV;70000;3;7;250
+2019;Ford;Explorer;SUV;82000;3;7;250
+2020;Ford;Explorer;SUV;94000;3;7;250
+2021;Ford;Explorer;SUV;106000;3;7;250
+2022;Ford;Explorer;SUV;118000;3;7;250
+2023;Ford;Explorer;SUV;130000;3;7;250
+2024;Ford;Explorer;SUV;142000;3;7;250
+2025;Ford;Explorer;SUV;145000;3;7;250
+2002;Ford;Fiesta;Hatchback;2600;2;4;150
+2003;Ford;Fiesta;Hatchback;5000;2;4;150
+2004;Ford;Fiesta;Hatchback;6000;2;4;150
+2005;Ford;Fiesta;Hatchback;7000;2;4;150
+2006;Ford;Fiesta;Hatchback;8000;2;5;150
+2007;Ford;Fiesta;Hatchback;9000;2;5;175
+2008;Ford;Fiesta;Hatchback;11000;2;5;175
+2009;Ford;Fiesta;Hatchback;16000;2;5;175
+2010;Ford;Fiesta;Hatchback;18000;2;5;175
+2011;Ford;Fiesta;Hatchback;20000;2;5;175
+2013;Ford;Fiesta;Hatchback;26000;2;6;175
+2015;Ford;Fiesta;Hatchback;32000;2;6;185
+2017;Ford;Fiesta;Hatchback;40000;2;6;185
+2019;Ford;Fiesta;Hatchback;65000;2;6;185
+2021;Ford;Fiesta;Hatchback;80000;2;6;185
+2023;Ford;Fiesta;Hatchback;90000;2;6;288
+2002;Ford;Focus;Sedan, Hatchback;4000;2;5;170
+2003;Ford;Focus;Sedan, Hatchback;5500;2;5;170
+2004;Ford;Focus;Sedan, Hatchback;7000;2;5;170
+2005;Ford;Focus;Sedan, Hatchback;8500;2;5;170
+2006;Ford;Focus;Sedan, Hatchback;10000;2;5;185
+2008;Ford;Focus;Sedan, Hatchback;11500;2;5;185
+2010;Ford;Focus;Sedan, Hatchback;13000;2;6;185
+2012;Ford;Focus;Sedan, Hatchback;14500;2;6;185
+2014;Ford;Focus;Sedan, Hatchback;16000;2;7;205
+2016;Ford;Focus;Sedan, Hatchback;21000;2;7;205
+2017;Ford;Focus;Sedan, Hatchback;30000;2;7;205
+2018;Ford;Focus;Sedan, Hatchback;39000;2;7;205
+2019;Ford;Focus;Sedan, Hatchback;48000;2;7;205
+2020;Ford;Focus;Sedan, Hatchback;57000;2;7;205
+2021;Ford;Focus;Sedan, Hatchback;66000;2;7;205
+2022;Ford;Focus;Sedan, Hatchback;75000;2;7;205
+2003;Ford;Fusion;Sedan;9000;2;5;301
+2005;Ford;Fusion;Sedan;11000;2;5;220
+2007;Ford;Fusion;Sedan;14000;2;5;220
+2009;Ford;Fusion;Sedan;16000;3;6;220
+2011;Ford;Fusion;Sedan;21000;3;6;220
+2013;Ford;Fusion;Sedan;36000;3;7;240
+2015;Ford;Fusion;Sedan;56000;3;7;240
+2017;Ford;Fusion;Sedan;63000;3;7;240
+2019;Ford;Fusion;Sedan;70000;3;7;240
+2018;Ford;Mustang;Coupe, Convertible;120000;1;7;270
+2019;Ford;Mustang;Coupe, Convertible;150000;1;7;270
+2020;Ford;Mustang;Coupe, Convertible;185000;1;7;270
+2021;Ford;Mustang;Coupe, Convertible;200000;1;8;270
+2022;Ford;Mustang;Coupe, Convertible;215000;1;8;290
+2023;Ford;Mustang;Convertible, Coupe;230000;1;8;290
+2024;Ford;Mustang;Coupe, Convertible;245000;1;8;290
+2025;Ford;Mustang;Convertible, Coupe;260000;1;8;290
+2006;Ford;S-MAX;Sedan, Wagon;13000;1;5;185
+2007;Ford;S-MAX;Van/Minivan;14000;3;5;185
+2008;Ford;S-MAX;Van/Minivan;15000;3;5;185
+2009;Ford;S-MAX;Van/Minivan;16000;3;5;185
+2010;Ford;S-MAX;Van/Minivan;17000;3;5;185
+2011;Ford;S-MAX;Van/Minivan;18000;3;5;185
+2012;Ford;S-MAX;Van/Minivan;19000;3;6;205
+2013;Ford;S-MAX;Van/Minivan;24000;3;6;205
+2014;Ford;S-MAX;Van/Minivan;29000;3;7;205
+2015;Ford;S-MAX;Van/Minivan;38000;3;7;205
+2016;Ford;S-MAX;Van/Minivan;47000;3;7;220
+2017;Ford;S-MAX;Van/Minivan;56000;3;7;220
+2018;Ford;S-MAX;Van/Minivan;65000;3;7;220
+2019;Ford;S-MAX;Van/Minivan;74000;3;7;220
+2020;Ford;S-MAX;Van/Minivan;88000;3;7;220
+2021;Ford;S-MAX;Van/Minivan;102000;3;7;220
+2022;Ford;S-MAX;Van/Minivan;116000;3;5;220
+2001;Honda;Accord;Sedan, Coupe;6000;1;5;210
+2002;Honda;Accord;Sedan, Coupe;7500;1;5;210
+2003;Honda;Accord;Sedan, Coupe;9000;1;5;210
+2004;Honda;Accord;Sedan, Coupe;10500;1;6;230
+2005;Honda;Accord;Sedan, Coupe;12000;2;6;230
+2006;Honda;Accord;Sedan, Coupe;13500;2;6;230
+2007;Honda;Accord;Sedan, Coupe;15000;2;6;230
+2008;Honda;Accord;Sedan, Coupe;16500;2;6;230
+2001;Honda;Civic;Sedan, Coupe;2500;2;4;180
+2002;Honda;Civic;Sedan, Coupe;3000;2;4;180
+2003;Honda;Civic;Sedan, Coupe;3500;2;4;180
+2004;Honda;Civic;Sedan, Coupe;4000;2;4;180
+2005;Honda;Civic;Sedan, Coupe;5000;2;4;180
+2006;Honda;Civic;Sedan, Coupe;6000;2;4;180
+2007;Honda;Civic;Sedan, Coupe;7000;2;5;190
+2008;Honda;Civic;Sedan, Coupe;8000;2;5;190
+2009;Honda;Civic;Sedan, Coupe;9000;2;5;190
+2010;Honda;Civic;Sedan, Coupe;18000;2;5;190
+2011;Honda;Civic;Sedan, Coupe;25000;2;5;190
+2012;Honda;Civic;Sedan, Coupe;32000;2;5;190
+2013;Honda;Civic;Sedan, Coupe;39000;2;5;205
+2014;Honda;Civic;Sedan, Coupe;46000;2;5;205
+2015;Honda;Civic;Sedan, Coupe;53000;2;6;205
+2016;Honda;Civic;Sedan, Coupe;60000;2;6;205
+2017;Honda;Civic;Sedan, Coupe;67000;2;6;215
+2018;Honda;Civic;Sedan, Coupe;74000;2;6;215
+2019;Honda;Civic;Sedan, Coupe;81000;2;6;215
+2020;Honda;Civic;Sedan, Coupe;88000;2;6;215
+2021;Honda;Civic;Sedan, Coupe;95000;2;6;215
+2001;Honda;CR-V;SUV;10500;3;6;210
+2002;Honda;CR-V;SUV;11500;3;6;210
+2003;Honda;CR-V;SUV;12500;3;6;210
+2004;Honda;CR-V;SUV;13500;3;6;210
+2005;Honda;CR-V;SUV;14500;3;6;210
+2006;Honda;CR-V;SUV;15500;3;6;210
+2007;Honda;CR-V;SUV;16500;3;6;220
+2008;Honda;CR-V;SUV;18000;3;7;220
+2009;Honda;CR-V;SUV;19000;3;7;220
+2010;Honda;CR-V;SUV;20000;3;7;220
+2011;Honda;CR-V;SUV;21000;3;7;220
+2012;Honda;CR-V;SUV;23000;3;7;240
+2013;Honda;CR-V;SUV;26000;3;7;240
+2014;Honda;CR-V;SUV;29000;3;8;240
+2015;Honda;CR-V;SUV;32000;3;8;240
+2016;Honda;CR-V;SUV;35000;3;8;240
+2017;Honda;CR-V;SUV;38000;3;8;240
+2018;Honda;CR-V;SUV;47000;3;8;240
+2019;Honda;CR-V;SUV;56000;3;8;265
+2020;Honda;CR-V;SUV;65000;3;8;265
+2021;Honda;CR-V;SUV;70000;3;8;265
+2022;Honda;CR-V;SUV;85000;3;8;265
+2023;Honda;CR-V;SUV;100000;3;8;265
+2024;Honda;CR-V;SUV;115000;3;8;265
+2025;Honda;CR-V;SUV;130000;3;8;265
+2015;Honda;HR-V;Coupe;45000;2;5;195
+2016;Honda;HR-V;Coupe;49000;2;5;210
+2017;Honda;HR-V;Coupe;53000;2;6;210
+2018;Honda;HR-V;Coupe;57000;2;6;210
+2019;Honda;HR-V;Coupe;61000;2;6;210
+2020;Honda;HR-V;Coupe;65000;2;6;210
+2021;Honda;HR-V;Coupe;69000;2;6;210
+2022;Honda;HR-V;Coupe;73000;2;6;210
+2023;Honda;HR-V;Coupe;80000;2;6;230
+2024;Honda;HR-V;Coupe;90000;2;6;230
+2025;Honda;HR-V;Coupe;100000;1;6;230
+2019;Honda;Pilot;SUV;75000;3;7;250
+2020;Honda;Pilot;SUV;80000;3;7;250
+2021;Honda;Pilot;SUV;90000;3;7;250
+2022;Honda;Pilot;SUV;95000;3;7;250
+2023;Honda;Pilot;SUV;110000;3;7;250
+2024;Honda;Pilot;SUV;125000;3;7;250
+2025;Honda;Pilot;SUV;140000;3;7;250
+2010;Hyundai;Elantra;Hatchback, Sedan;23000;2;5;170
+2011;Hyundai;Elantra;Hatchback, Sedan;29000;2;5;170
+2012;Hyundai;Elantra;Hatchback, Sedan;35000;2;5;170
+2013;Hyundai;Elantra;Hatchback, Sedan;41000;2;5;170
+2014;Hyundai;Elantra;Hatchback, Sedan;47000;2;5;170
+2015;Hyundai;Elantra;Hatchback, Sedan;53000;2;6;185
+2016;Hyundai;Elantra;Hatchback, Sedan;55000;2;6;185
+2017;Hyundai;Elantra;Hatchback, Sedan;60000;2;6;185
+2018;Hyundai;Elantra;Hatchback, Sedan;65000;2;6;185
+2019;Hyundai;Elantra;Hatchback, Sedan;70000;2;6;185
+2020;Hyundai;Elantra;Hatchback, Sedan;75000;2;6;185
+2021;Hyundai;Elantra;Hatchback, Sedan;80000;2;6;185
+2022;Hyundai;Elantra;Hatchback, Sedan;85000;2;6;185
+2023;Hyundai;Elantra;Hatchback, Sedan;90000;2;6;200
+2008;Hyundai;i20;Hatchback, Sedan;9000;2;5;140
+2009;Hyundai;i20;Hatchback, Sedan;11000;2;5;140
+2010;Hyundai;i20;Hatchback, Sedan;13000;2;5;140
+2011;Hyundai;i20;Hatchback, Sedan;15000;2;5;140
+2012;Hyundai;i20;Hatchback, Sedan;17000;2;6;140
+2013;Hyundai;i20;Hatchback, Sedan;19000;2;6;155
+2014;Hyundai;i20;Hatchback, Sedan;21000;2;6;155
+2015;Hyundai;i20;Hatchback, Sedan;23000;2;6;155
+2016;Hyundai;i20;Hatchback, Sedan;25000;2;6;155
+2017;Hyundai;i20;Hatchback, Sedan;35000;2;6;155
+2018;Hyundai;i20;Hatchback, Sedan;40000;2;6;155
+2019;Hyundai;i20;Hatchback, Sedan;50000;2;6;155
+2020;Hyundai;i20;Hatchback, Sedan;55000;2;6;155
+2021;Hyundai;i20;Hatchback, Sedan;60000;2;6;160
+2022;Hyundai;i20;Hatchback, Sedan;65000;2;6;160
+2023;Hyundai;i20;Hatchback, Sedan;70000;2;6;160
+2024;Hyundai;i20;Hatchback, Sedan;75000;2;6;160
+2025;Hyundai;i20;Hatchback, Sedan;80000;2;6;160
+2007;Hyundai;i30;Hatchback, Sedan;10500;2;5;150
+2008;Hyundai;i30;Hatchback, Sedan;13000;2;5;297
+2009;Hyundai;i30;Hatchback, Sedan;19000;2;5;280
+2010;Hyundai;i30;Hatchback, Sedan;20000;2;5;195
+2011;Hyundai;i30;Hatchback, Sedan;28000;2;5;229
+2012;Hyundai;i30;Hatchback, Sedan;35000;2;5;207
+2013;Hyundai;i30;Hatchback, Sedan;40000;2;6;104
+2014;Hyundai;i30;Hatchback, Sedan;54000;2;6;198
+2015;Hyundai;i30;Hatchback, Sedan;60000;2;6;165
+2016;Hyundai;i30;Hatchback, Sedan;66000;2;6;280
+2017;Hyundai;i30;Hatchback, Sedan;72000;2;7;239
+2018;Hyundai;i30;Hatchback, Sedan;78000;2;7;103
+2019;Hyundai;i30;Hatchback, Sedan;84000;2;7;295
+2020;Hyundai;i30;Hatchback, Sedan;90000;2;7;117
+2021;Hyundai;i30;Hatchback, Sedan;96000;2;7;207
+2022;Hyundai;i30;Hatchback, Sedan;102000;2;7;235
+2023;Hyundai;i30;Hatchback, Sedan;108000;2;7;128
+2024;Hyundai;i30;Hatchback, Sedan;114000;2;7;271
+2025;Hyundai;i30;Hatchback, Sedan;120000;2;7;155
+2011;Hyundai;i40;Hatchback, Sedan;344525;2;6;225
+2012;Hyundai;i40;Hatchback, Sedan;120410;2;6;225
+2013;Hyundai;i40;Hatchback, Sedan;96754;2;6;225
+2014;Hyundai;i40;Hatchback, Sedan;366404;2;6;225
+2015;Hyundai;i40;Hatchback, Sedan;454961;2;7;225
+2016;Hyundai;i40;Hatchback, Sedan;49853;2;7;225
+2017;Hyundai;i40;Hatchback, Sedan;451512;2;7;225
+2018;Hyundai;i40;Hatchback, Sedan;513972;2;7;240
+2019;Hyundai;i40;Hatchback, Sedan;394325;2;8;240
+2020;Hyundai;i40;Hatchback, Sedan;156681;2;8;240
+2021;Hyundai;i40;Hatchback, Sedan;317938;2;8;240
+2022;Hyundai;i40;Hatchback, Sedan;554237;2;8;240
+2023;Hyundai;i40;Hatchback, Sedan;132608;2;8;240
+2024;Hyundai;i40;Hatchback, Sedan;437700;2;8;240
+2025;Hyundai;i40;Hatchback, Sedan;565776;2;8;240
+2017;Hyundai;Kona;Smart SUV;50000;3;6;210
+2018;Hyundai;Kona;Smart SUV;55000;3;6;210
+2019;Hyundai;Kona;Smart SUV;60000;3;6;210
+2020;Hyundai;Kona;Smart SUV;75000;3;6;210
+2021;Hyundai;Kona;Smart SUV;95000;3;7;210
+2022;Hyundai;Kona;Smart SUV;125000;3;7;210
+2023;Hyundai;Kona;Smart SUV;145000;3;7;210
+2024;Hyundai;Kona;Smart SUV;160000;3;7;210
+2025;Hyundai;Kona;Smart SUV;165000;3;8;220
+2013;Hyundai;Santa Fe;SUV;45000;3;7;230
+2014;Hyundai;Santa Fe;SUV;58000;3;7;230
+2015;Hyundai;Santa Fe;SUV;71000;3;8;230
+2016;Hyundai;Santa Fe;SUV;84000;3;8;230
+2017;Hyundai;Santa Fe;SUV;97000;3;8;230
+2018;Hyundai;Santa Fe;SUV;110000;3;8;230
+2019;Hyundai;Santa Fe;SUV;123000;3;8;250
+2020;Hyundai;Santa Fe;SUV;136000;3;8;250
+2021;Hyundai;Santa Fe;SUV;140000;3;8;250
+2022;Hyundai;Santa Fe;SUV;170000;3;8;250
+2023;Hyundai;Santa Fe;SUV;200000;3;8;250
+2024;Hyundai;Santa Fe;SUV;230000;3;8;250
+2025;Hyundai;Santa Fe;SUV;260000;3;8;250
+2004;Hyundai;Tucson;SUV;12000;3;6;190
+2005;Hyundai;Tucson;SUV;15000;3;6;190
+2006;Hyundai;Tucson;SUV;18000;3;6;190
+2007;Hyundai;Tucson;SUV;21000;3;6;190
+2008;Hyundai;Tucson;SUV;24000;3;6;190
+2009;Hyundai;Tucson;SUV;27000;3;6;190
+2010;Hyundai;Tucson;SUV;30000;3;6;190
+2011;Hyundai;Tucson;SUV;33000;3;6;190
+2012;Hyundai;Tucson;SUV;35000;3;6;190
+2013;Hyundai;Tucson;SUV;38000;3;6;190
+2014;Hyundai;Tucson;SUV;40000;3;7;190
+2015;Hyundai;Tucson;SUV;42000;3;7;190
+2016;Hyundai;Tucson;SUV;55000;3;7;190
+2017;Hyundai;Tucson;SUV;60000;3;7;205
+2018;Hyundai;Tucson;SUV;75000;3;7;205
+2019;Hyundai;Tucson;SUV;90000;3;7;205
+2020;Hyundai;Tucson;SUV;105000;3;7;205
+2021;Hyundai;Tucson;SUV;120000;3;7;205
+2022;Hyundai;Tucson;SUV;135000;3;7;205
+2023;Hyundai;Tucson;SUV;150000;3;7;205
+2024;Hyundai;Tucson;SUV;165000;3;7;205
+2025;Hyundai;Tucson;SUV;180000;3;8;240
+2018;Jaguar;E-PACE;Compact SUV;86000;3;8;240
+2019;Jaguar;E-PACE;Compact SUV;95000;3;8;240
+2020;Jaguar;E-PACE;Compact SUV;130000;3;8;240
+2021;Jaguar;E-PACE;Compact SUV;145000;3;8;240
+2022;Jaguar;E-PACE;Compact SUV;170000;3;8;240
+2023;Jaguar;E-PACE;Compact SUV;200000;3;8;240
+2024;Jaguar;E-PACE;Compact SUV;242000;3;8;240
+2025;Jaguar;E-PACE;Compact SUV;250000;3;8;260
+2016;Jaguar;F-PACE;Compact SUV;110000;3;8;260
+2017;Jaguar;F-PACE;Compact SUV;125000;3;8;260
+2018;Jaguar;F-PACE;Compact SUV;140000;3;8;260
+2019;Jaguar;F-PACE;Compact SUV;155000;3;8;260
+2020;Jaguar;F-PACE;Compact SUV;170000;3;8;260
+2021;Jaguar;F-PACE;Compact SUV;185000;3;8;270
+2022;Jaguar;F-PACE;Compact SUV;200000;3;8;270
+2023;Jaguar;F-PACE;Compact SUV;215000;3;8;270
+2024;Jaguar;F-PACE;Compact SUV;255000;3;8;270
+2025;Jaguar;F-PACE;Compact SUV;270000;3;8;270
+2016;Jaguar;F-TYPE;Coupe;125000;1;7;280
+2017;Jaguar;F-TYPE;Coupe;134000;1;7;280
+2018;Jaguar;F-TYPE;Coupe;152000;1;7;290
+2019;Jaguar;F-TYPE;Coupe;180000;1;7;290
+2020;Jaguar;F-TYPE;Coupe;185000;1;7;290
+2021;Jaguar;F-TYPE;Coupe;220000;1;8;290
+2022;Jaguar;F-TYPE;Coupe;255000;1;8;290
+2023;Jaguar;F-TYPE;Coupe;290000;1;8;290
+2024;Jaguar;F-TYPE;Coupe;340000;1;9;290
+2025;Jaguar;F-TYPE;Coupe;400000;1;9;290
+2006;Kia;Carens;MiniVAN;5500;3;3;160
+2007;Kia;Carens;MiniVAN;6300;3;4;160
+2008;Kia;Carens;MiniVAN;7100;3;4;160
+2009;Kia;Carens;MiniVAN;7900;3;4;160
+2010;Kia;Carens;MiniVAN;8700;3;4;160
+2011;Kia;Carens;MiniVAN;9500;3;4;160
+2012;Kia;Carens;MiniVAN;12000;3;4;160
+2013;Kia;Carens;MiniVAN;17000;3;5;170
+2014;Kia;Carens;MiniVAN;22000;3;5;170
+2015;Kia;Carens;MiniVAN;26000;3;5;170
+2016;Kia;Carens;MiniVAN;34000;3;5;170
+2017;Kia;Carens;MiniVAN;42000;3;5;170
+2006;Kia;Cee'd;Hatchback, Sedan;5000;2;3;155
+2007;Kia;Cee'd;Hatchback, Sedan;5500;2;3;155
+2008;Kia;Cee'd;Hatchback, Sedan;6000;2;3;155
+2009;Kia;Cee'd;Hatchback, Sedan;6500;2;3;155
+2010;Kia;Cee'd;Hatchback, Sedan;8000;2;3;155
+2011;Kia;Cee'd;Hatchback, Sedan;11500;2;3;155
+2012;Kia;Cee'd;Hatchback, Sedan;14000;2;3;155
+2013;Kia;Cee'd;Hatchback, Sedan;20000;2;4;155
+2014;Kia;Cee'd;Hatchback, Sedan;24000;2;4;165
+2015;Kia;Cee'd;Hatchback, Sedan;30000;2;4;165
+2016;Kia;Cee'd;Hatchback, Sedan;36000;2;4;165
+2017;Kia;Cee'd;Hatchback, Sedan;42000;2;4;165
+2018;Kia;Cee'd;Hatchback, Sedan;48000;2;4;165
+2019;Kia;Cee'd;Hatchback, Sedan;54000;2;4;165
+2020;Kia;Cee'd;Hatchback, Sedan;60000;2;4;165
+2021;Kia;Cee'd;Hatchback, Sedan;66000;2;4;165
+2022;Kia;Cee'd;Hatchback, Sedan;72000;2;5;165
+2023;Kia;Cee'd;Hatchback, Sedan;78000;2;5;165
+2024;Kia;Cee'd;Hatchback, Sedan;84000;2;5;165
+2025;Kia;Cee'd;Hatchback, Sedan;90000;2;5;165
+2012;Kia;Optima;Sedan;28000;2;5;175
+2013;Kia;Optima;Sedan;29500;2;5;175
+2014;Kia;Optima;Sedan;31000;2;5;175
+2015;Kia;Optima;Sedan;35000;2;5;175
+2016;Kia;Optima;Sedan;41000;2;5;175
+2017;Kia;Optima;Sedan;47000;2;5;175
+2018;Kia;Optima;Sedan;53000;2;5;175
+2019;Kia;Optima;Sedan;59000;2;5;175
+2020;Kia;Optima;Sedan;65000;2;5;125
+2001;Kia;Rio;Hatchback;2500;2;9;125
+2002;Kia;Rio;Hatchback;3100;2;3;125
+2003;Kia;Rio;Hatchback;3700;2;3;125
+2004;Kia;Rio;Hatchback;4300;2;3;125
+2005;Kia;Rio;Hatchback;4900;2;3;125
+2006;Kia;Rio;Hatchback;5500;2;3;125
+2007;Kia;Rio;Hatchback;6100;2;3;125
+2008;Kia;Rio;Hatchback;7800;2;3;125
+2009;Kia;Rio;Hatchback;9500;2;3;145
+2010;Kia;Rio;Hatchback;11200;2;3;145
+2011;Kia;Rio;Hatchback;12900;2;3;145
+2012;Kia;Rio;Hatchback;14600;2;3;145
+2013;Kia;Rio;Hatchback;16300;2;3;145
+2014;Kia;Rio;Hatchback;18000;2;4;145
+2015;Kia;Rio;Hatchback;21000;2;4;145
+2016;Kia;Rio;Hatchback;24000;2;4;145
+2017;Kia;Rio;Hatchback;38000;2;4;160
+2018;Kia;Rio;Hatchback;43000;2;4;160
+2019;Kia;Rio;Hatchback;48000;2;4;160
+2020;Kia;Rio;Hatchback;53000;2;4;160
+2021;Kia;Rio;Hatchback;58000;2;4;160
+2022;Kia;Rio;Hatchback;59000;2;4;160
+2023;Kia;Rio;Hatchback;60000;2;4;160
+2001;Kia;Sportage;SUV;4000;3;5;180
+2002;Kia;Sportage;SUV;4500;3;5;180
+2003;Kia;Sportage;SUV;5000;3;5;180
+2004;Kia;Sportage;SUV;5500;3;5;180
+2005;Kia;Sportage;SUV;6000;3;5;180
+2006;Kia;Sportage;SUV;6500;3;5;180
+2007;Kia;Sportage;SUV;8000;3;5;180
+2008;Kia;Sportage;SUV;9500;3;5;180
+2009;Kia;Sportage;SUV;11000;3;5;180
+2010;Kia;Sportage;SUV;12500;3;5;180
+2011;Kia;Sportage;SUV;14000;3;6;195
+2012;Kia;Sportage;SUV;15500;3;6;195
+2013;Kia;Sportage;SUV;18000;3;6;195
+2014;Kia;Sportage;SUV;20500;3;6;195
+2015;Kia;Sportage;SUV;23000;3;6;195
+2016;Kia;Sportage;SUV;25500;3;6;210
+2017;Kia;Sportage;SUV;40000;3;6;210
+2018;Kia;Sportage;SUV;60000;3;6;210
+2019;Kia;Sportage;SUV;80000;3;6;210
+2020;Kia;Sportage;SUV;105000;3;6;210
+2021;Kia;Sportage;SUV;112000;3;7;210
+2022;Kia;Sportage;SUV;119000;3;7;210
+2023;Kia;Sportage;SUV;126000;3;7;210
+2024;Kia;Sportage;SUV;133000;3;7;210
+2025;Kia;Sportage;SUV;140000;3;7;210
+2019;Lamborghini;Ursus;SUV;500000;1;8;310
+2020;Lamborghini;Ursus;SUV;550000;1;8;310
+2021;Lamborghini;Ursus;SUV;590000;1;8;310
+2022;Lamborghini;Ursus;SUV;630000;1;8;330
+2023;Lamborghini;Ursus;SUV;670000;1;8;330
+2024;Lamborghini;Ursus;SUV;710000;1;8;330
+2025;Lamborghini;Ursus;SUV;750000;1;8;330
+2021;Land Rover;Defender;SUV;220000;5;7;230
+2022;Land Rover;Defender;SUV;250000;5;7;230
+2023;Land Rover;Defender;SUV;280000;5;7;230
+2024;Land Rover;Defender;SUV;340000;5;7;260
+2025;Land Rover;Defender;SUV;450000;5;8;260
+2016;Land Rover;Discovery;SUV;110000;5;6;210
+2017;Land Rover;Discovery;SUV;130000;5;6;210
+2018;Land Rover;Discovery;SUV;150000;5;6;210
+2019;Land Rover;Discovery;SUV;170000;5;6;210
+2020;Land Rover;Discovery;SUV;190000;5;6;210
+2021;Land Rover;Discovery;SUV;220000;5;7;220
+2022;Land Rover;Discovery;SUV;260000;5;7;220
+2023;Land Rover;Discovery;SUV;300000;5;7;220
+2024;Land Rover;Discovery;SUV;340000;5;7;220
+2025;Land Rover;Discovery;SUV;380000;5;7;220
+2005;Land Rover;Range Rover Sport;SUV;26000;5;8;250
+2006;Land Rover;Range Rover Sport;SUV;30000;5;8;250
+2007;Land Rover;Range Rover Sport;SUV;34000;5;8;250
+2008;Land Rover;Range Rover Sport;SUV;38000;5;8;250
+2009;Land Rover;Range Rover Sport;SUV;42000;5;8;250
+2010;Land Rover;Range Rover Sport;SUV;46000;5;8;250
+2011;Land Rover;Range Rover Sport;SUV;50000;5;8;250
+2012;Land Rover;Range Rover Sport;SUV;85000;5;8;250
+2013;Land Rover;Range Rover Sport;SUV;120000;5;8;250
+2014;Land Rover;Range Rover Sport;SUV;155000;5;8;250
+2015;Land Rover;Range Rover Sport;SUV;260000;5;8;270
+2016;Land Rover;Range Rover Sport;SUV;250000;5;8;270
+2017;Land Rover;Range Rover Sport;SUV;286000;5;8;270
+2018;Land Rover;Range Rover Sport;SUV;299000;5;8;270
+2019;Land Rover;Range Rover Sport;SUV;312000;5;8;270
+2020;Land Rover;Range Rover Sport;SUV;325000;5;8;270
+2021;Land Rover;Range Rover Sport;SUV;340000;5;8;270
+2022;Land Rover;Range Rover Sport;SUV;355000;5;8;270
+2023;Land Rover;Range Rover Sport;SUV;370000;5;8;270
+2024;Land Rover;Range Rover Sport;SUV;385000;5;8;270
+2025;Land Rover;Range Rover Sport;SUV;400000;5;8;270
+2017;Lexus;NX;SUV;80000;3;8;250
+2018;Lexus;NX;SUV;105000;3;8;250
+2019;Lexus;NX;SUV;128000;3;8;250
+2020;Lexus;NX;SUV;160000;3;8;250
+2021;Lexus;NX;SUV;178000;3;8;250
+2022;Lexus;NX;SUV;196000;3;8;250
+2023;Lexus;NX;SUV;214000;3;8;270
+2024;Lexus;NX;SUV;232000;3;8;270
+2025;Lexus;NX;SUV;250000;3;8;270
+2004;Lexus;RX;SUV;22000;3;8;207
+2005;Lexus;RX;SUV;23500;3;8;149
+2006;Lexus;RX;SUV;25000;3;8;230
+2007;Lexus;RX;SUV;26500;3;8;203
+2008;Lexus;RX;SUV;28000;3;8;143
+2009;Lexus;RX;SUV;29500;3;8;262
+2010;Lexus;RX;SUV;35000;3;8;185
+2011;Lexus;RX;SUV;36500;3;8;253
+2012;Lexus;RX;SUV;55000;3;8;295
+2013;Lexus;RX;SUV;70000;3;8;314
+2014;Lexus;RX;SUV;90000;3;8;172
+2015;Lexus;RX;SUV;120000;3;8;144
+2016;Lexus;RX;SUV;160000;3;8;239
+2017;Lexus;RX;SUV;180000;3;8;170
+2018;Lexus;RX;SUV;200000;3;8;317
+2019;Lexus;RX;SUV;220000;3;8;155
+2020;Lexus;RX;SUV;260000;3;8;240
+2021;Lexus;RX;SUV;278000;3;8;158
+2022;Lexus;RX;SUV;296000;3;8;140
+2023;Lexus;RX;SUV;314000;3;8;314
+2024;Lexus;RX;SUV;332000;3;8;95
+2025;Lexus;RX;SUV;350000;3;8;185
+2019;Lexus;UX;SUV;100000;3;7;190
+2020;Lexus;UX;SUV;107000;3;7;190
+2021;Lexus;UX;SUV;114000;3;7;190
+2022;Lexus;UX;SUV;121000;3;7;190
+2023;Lexus;UX;SUV;128000;3;7;190
+2024;Lexus;UX;SUV;137000;3;7;190
+2025;Lexus;UX;SUV;146000;3;7;190
+2011;Lotus;Elise;Coupe;1442000;2;6;301
+2017;MAZDA;323;Hatchback;1694000;1;4;239
+2002;MAZDA;626;Sedan;1701000;4;9;228
+2002;MAZDA;626;Sedan;1708000;1;7;311
+2020;MAZDA;626;Sedan;1715000;1;7;159
+2021;MAZDA;626;Sedan;1722000;3;1;238
+2024;MAZDA;626;Sedan;1729000;1;4;192
+2025;MAZDA;626;Sedan;1736000;1;5;153
+2025;MAZDA;626;Sedan;1743000;3;4;270
+2018;MAZDA;929;Sedan;1750000;4;3;171
+2019;MAZDA;929;Sedan;1757000;4;2;215
+2019;MAZDA;929;Sedan;1764000;3;3;300
+2019;MAZDA;929;Sedan;1771000;3;4;230
+2002;MAZDA;B-Series Cab Plus;Pickup;1778000;4;6;118
+2003;MAZDA;B-Series Cab Plus;Pickup;1785000;3;7;225
+2004;MAZDA;B-Series Cab Plus;Pickup;1792000;2;1;112
+2020;MAZDA;B-Series Cab Plus;Pickup;1799000;4;9;277
+2022;MAZDA;B-Series Cab Plus;Pickup;1806000;2;9;139
+2025;MAZDA;B-Series Cab Plus;Pickup;1813000;4;1;238
+2005;MAZDA;B-Series Extended Cab;Pickup;1820000;3;5;90
+2007;MAZDA;B-Series Extended Cab;Pickup;1827000;1;7;117
+2009;MAZDA;B-Series Extended Cab;Pickup;1834000;3;5;91
+2004;MAZDA;B-Series Regular Cab;Pickup;1841000;2;5;136
+2006;MAZDA;B-Series Regular Cab;Pickup;1848000;2;2;215
+2007;MAZDA;B-Series Regular Cab;Pickup;1855000;1;8;250
+2019;MAZDA;B-Series Regular Cab;Pickup;1862000;1;6;226
+2021;MAZDA;B-Series Regular Cab;Pickup;1869000;1;3;168
+2022;MAZDA;B-Series Regular Cab;Pickup;1876000;4;4;276
+2022;MAZDA;B-Series Regular Cab;Pickup;1883000;2;9;156
+2024;MAZDA;B-Series Regular Cab;Pickup;1890000;2;8;250
+2016;MAZDA;CX-3;SUV;1897000;3;9;283
+2017;MAZDA;CX-3;SUV;1904000;3;6;202
+2020;MAZDA;CX-30;SUV;1911000;1;3;111
+2013;MAZDA;CX-5;SUV;1918000;1;6;264
+2014;MAZDA;CX-5;SUV;1925000;3;7;285
+2016;MAZDA;CX-5;SUV;1932000;2;1;292
+2020;MAZDA;CX-5;SUV;1939000;1;8;266
+2008;MAZDA;CX-7;SUV;1946000;2;3;228
+2007;MAZDA;CX-9;SUV;1953000;2;5;202
+2010;MAZDA;CX-9;SUV;1960000;4;7;262
+2010;MAZDA;CX-9;SUV;1967000;2;4;179
+2012;MAZDA;CX-9;SUV;1974000;3;6;181
+2014;MAZDA;CX-9;SUV;1981000;1;2;186
+2015;MAZDA;CX-9;SUV;1988000;3;1;234
+2016;MAZDA;CX-9;SUV;1995000;2;7;239
+2017;MAZDA;CX-9;SUV;2002000;3;4;115
+2019;MAZDA;CX-9;SUV;2009000;4;6;108
+2019;MAZDA;CX-9;SUV;2016000;1;5;231
+2020;MAZDA;CX-9;SUV;2023000;4;4;293
+2014;MAZDA;MAZDA2;Hatchback;2030000;2;8;164
+2008;MAZDA;MAZDA3;Sedan, Hatchback;2037000;2;2;202
+2008;MAZDA;MAZDA3;Sedan, Hatchback;2044000;4;4;92
+2009;MAZDA;MAZDA3;Sedan, Hatchback;2051000;4;4;294
+2010;MAZDA;MAZDA3;Sedan, Hatchback;2058000;3;2;100
+2011;MAZDA;MAZDA3;Sedan, Hatchback;2065000;4;6;237
+2012;MAZDA;MAZDA3;Hatchback, Sedan;2072000;3;7;277
+2014;MAZDA;MAZDA3;Sedan, Hatchback;2079000;1;7;175
+2015;MAZDA;MAZDA3;Sedan, Hatchback;2086000;2;8;227
+2017;MAZDA;MAZDA3;Hatchback, Sedan;2093000;4;1;227
+2017;MAZDA;MAZDA3;Hatchback, Sedan;2100000;2;8;138
+2017;MAZDA;MAZDA3;Hatchback, Sedan;2107000;3;8;104
+2020;MAZDA;MAZDA3;Sedan, Hatchback;2114000;1;1;96
+2020;MAZDA;MAZDA3;Sedan, Hatchback;2121000;3;9;185
+2007;MAZDA;MAZDA5;Van/Minivan;2128000;2;5;190
+2007;MAZDA;MAZDA5;Van/Minivan;2135000;2;5;111
+2008;MAZDA;MAZDA5;Van/Minivan;2142000;1;8;155
+2009;MAZDA;MAZDA5;Van/Minivan;2149000;4;1;119
+2012;MAZDA;MAZDA5;Van/Minivan;2156000;4;3;134
+2013;MAZDA;MAZDA5;Van/Minivan;2163000;1;5;277
+2003;MAZDA;MAZDA6;Sedan;2170000;4;6;114
+2003;MAZDA;MAZDA6;Sedan;2177000;1;8;234
+2009;MAZDA;MAZDA6;Sedan;2184000;1;6;272
+2011;MAZDA;MAZDA6;Sedan;2191000;1;6;264
+2015;MAZDA;MAZDA6;Sedan;2198000;3;6;281
+2016;MAZDA;MAZDA6;Sedan;2205000;2;8;255
+2020;MAZDA;MAZDA6;Sedan;2212000;1;2;218
+2020;MAZDA;MAZDA6;Sedan;2219000;2;4;182
+2001;MAZDA;Millenia;Sedan;2226000;3;3;296
+2002;MAZDA;Millenia;Sedan;2233000;3;6;180
+2020;MAZDA;Millenia;Sedan;2240000;2;6;296
+2025;MAZDA;Millenia;Sedan;2247000;4;5;242
+2001;MAZDA;MPV;Van/Minivan;2254000;1;5;234
+2002;MAZDA;MPV;Van/Minivan;2261000;3;1;266
+2002;MAZDA;MPV;Van/Minivan;2268000;3;4;264
+2003;MAZDA;MPV;Van/Minivan;2275000;4;5;173
+2005;MAZDA;MPV;Van/Minivan;2282000;3;9;286
+2006;MAZDA;MPV;Van/Minivan;2289000;1;1;207
+2019;MAZDA;MPV;Van/Minivan;2296000;1;6;261
+2019;MAZDA;MPV;Van/Minivan;2303000;2;1;264
+2020;MAZDA;MPV;Van/Minivan;2310000;1;1;266
+2001;MAZDA;MX-5 Miata;Convertible;2317000;4;6;286
+2002;MAZDA;MX-5 Miata;Convertible;2324000;3;5;212
+2003;MAZDA;MX-5 Miata;Convertible;2331000;2;5;212
+2005;MAZDA;MX-5 Miata;Convertible;2338000;1;1;164
+2009;MAZDA;MX-5 Miata;Convertible;2345000;3;5;133
+2010;MAZDA;MX-5 Miata;Convertible;2352000;3;3;260
+2012;MAZDA;MX-5 Miata;Convertible;2359000;3;9;226
+2017;MAZDA;MX-5 Miata;Convertible;2366000;2;2;146
+2017;MAZDA;MX-5 Miata;Convertible;2373000;1;7;180
+2017;MAZDA;MX-5 Miata;Convertible;2380000;4;8;143
+2019;MAZDA;MX-5 Miata;Convertible;2387000;3;1;174
+2019;MAZDA;MX-5 Miata;Convertible;2394000;3;1;195
+2021;MAZDA;MX-5 Miata;Convertible;2401000;2;5;218
+2021;MAZDA;MX-5 Miata;Convertible;2408000;2;9;234
+2021;MAZDA;MX-5 Miata;Convertible;2415000;4;3;284
+2017;MAZDA;MX-5 Miata RF;Convertible;2422000;1;7;125
+2019;MAZDA;MX-5 Miata RF;Convertible;2429000;4;8;270
+2017;MAZDA;Navajo;SUV;2436000;3;2;92
+2017;MAZDA;Navajo;SUV;2443000;4;9;198
+2019;MAZDA;Navajo;SUV;2450000;4;5;271
+2019;MAZDA;Navajo;SUV;2457000;4;5;127
+2001;MAZDA;Protege;Sedan;2464000;3;3;252
+2017;MAZDA;Protege;Sedan;2471000;3;3;139
+2022;MAZDA;Protege;Sedan;2478000;2;3;184
+2025;MAZDA;Protege;Sedan;2485000;3;9;314
+2002;MAZDA;Protege5;Hatchback;2492000;2;6;116
+2003;MAZDA;Protege5;Hatchback;2499000;4;1;249
+2020;MAZDA;RX-7;Hatchback;2506000;1;5;191
+2009;MAZDA;RX-8;Coupe;2513000;1;4;291
+2002;MAZDA;Tribute;SUV;2520000;1;3;141
+2002;MAZDA;Tribute;SUV;2527000;1;1;93
+2004;MAZDA;Tribute;SUV;2534000;2;6;317
+2005;MAZDA;Tribute;SUV;2541000;3;8;298
+2008;MAZDA;Tribute;SUV;2548000;3;4;267
+2010;MAZDA;Tribute;SUV;2555000;3;1;109
+2018;McLaren;570GT;Coupe;2562000;3;1;121
+2016;McLaren;570S;Coupe;2569000;1;4;257
+2016;McLaren;570S;Coupe;2576000;3;7;207
+2017;McLaren;570S;Coupe;2583000;3;9;262
+2017;McLaren;570S;Coupe;2590000;4;7;316
+2015;McLaren;650S;Coupe, Convertible;2597000;2;8;304
+2015;McLaren;650S;Coupe, Convertible;2604000;1;9;156
+2015;McLaren;650S;Coupe, Convertible;2611000;3;6;295
+2016;McLaren;650S;Convertible, Coupe;2618000;4;1;219
+2016;McLaren;650S;Convertible, Coupe;2625000;4;4;114
+2016;McLaren;675LT;Coupe;2632000;1;8;296
+2016;McLaren;675LT;Coupe;2639000;4;9;316
+2018;McLaren;720S;Coupe;2646000;1;4;208
+2012;McLaren;MP4-12C;Coupe;2653000;4;1;173
+2018;Mercedes-Benz;190 E;Sedan;2660000;1;2;272
+2017;Mercedes-Benz;300 CE;Coupe;2667000;2;4;236
+2018;Mercedes-Benz;300 D;Sedan;2674000;4;1;93
+2017;Mercedes-Benz;300 SD;Sedan;2681000;4;9;246
+2017;Mercedes-Benz;300 TE;Wagon;2688000;1;7;215
+2018;Mercedes-Benz;300 TE;Wagon;2695000;2;9;241
+2018;Mercedes-Benz;400 E;Sedan;2702000;2;7;151
+2018;Mercedes-Benz;400 E;Sedan;2709000;2;3;122
+2018;Mercedes-Benz;400 SEL;Sedan;2716000;3;7;117
+2017;Mercedes-Benz;500 E;Sedan;2723000;3;3;208
+2018;Mercedes-Benz;500 E;Sedan;2730000;4;5;225
+2018;Mercedes-Benz;500 E;Sedan;2737000;3;6;165
+2018;Mercedes-Benz;500 SEC;Coupe;2744000;3;2;190
+2017;Mercedes-Benz;500 SEL;Sedan;2751000;1;2;174
+2018;Mercedes-Benz;500 SEL;Sedan;2758000;4;2;278
+2017;Mercedes-Benz;500 SL;Convertible;2765000;1;8;146
+2018;Mercedes-Benz;500 SL;Convertible;2772000;2;4;158
+2018;Mercedes-Benz;600 SEL;Sedan;2779000;2;1;235
+2018;Mercedes-Benz;600 SEL;Sedan;2786000;3;3;107
+2014;Mercedes-Benz;B-Class;Hatchback;2793000;4;9;133
+2014;Mercedes-Benz;B-Class;Hatchback;2800000;2;6;213
+2014;Mercedes-Benz;B-Class;Hatchback;2807000;3;3;194
+2016;Mercedes-Benz;B-Class;Hatchback;2814000;4;7;254
+2017;Mercedes-Benz;B-Class;Hatchback;2821000;2;6;176
+2017;Mercedes-Benz;B-Class;Hatchback;2828000;4;7;157
+2005;Mercedes-Benz;C-Class;Sedan, Coupe, Wagon;2835000;4;1;261
+2005;Mercedes-Benz;C-Class;Sedan, Coupe, Wagon;2842000;1;3;292
+2006;Mercedes-Benz;C-Class;Sedan;2849000;4;6;273
+2007;Mercedes-Benz;C-Class;Sedan;2856000;1;5;140
+2014;Mercedes-Benz;C-Class;Sedan, Coupe;2863000;1;8;160
+2015;Mercedes-Benz;C-Class;Sedan, Coupe;2870000;3;8;257
+2019;Mercedes-Benz;C-Class;Sedan;2877000;1;4;212
+2019;Mercedes-Benz;C-Class;Convertible, Sedan, Coupe;2884000;1;1;211
+2020;Mercedes-Benz;C-Class;Sedan;2891000;3;3;165
+2023;Mercedes-Benz;C-Class;Sedan;2898000;3;9;299
+2016;Mercedes-Benz;CLA;Sedan;2905000;2;2;209
+2018;Mercedes-Benz;CLA;Sedan;2912000;2;2;273
+2015;Mercedes-Benz;CLA-Class;Sedan;2919000;2;7;183
+2003;Mercedes-Benz;CL-Class;Coupe;2926000;2;2;192
+2003;Mercedes-Benz;CL-Class;Coupe;2933000;2;8;215
+2005;Mercedes-Benz;CL-Class;Coupe;2940000;4;6;232
+2006;Mercedes-Benz;CL-Class;Coupe;2947000;3;6;135
+2006;Mercedes-Benz;CL-Class;Coupe;2954000;4;1;143
+2010;Mercedes-Benz;CL-Class;Coupe;2961000;4;2;121
+2013;Mercedes-Benz;CL-Class;Coupe;2968000;1;8;103
+2014;Mercedes-Benz;CL-Class;Coupe;2975000;4;1;104
+2003;Mercedes-Benz;CLK-Class;Convertible, Coupe;2982000;3;9;307
+2004;Mercedes-Benz;CLK-Class;Coupe, Convertible;2989000;2;9;290
+2006;Mercedes-Benz;CLK-Class;Coupe, Convertible;2996000;1;3;300
+2008;Mercedes-Benz;CLK-Class;Convertible, Coupe;3003000;3;6;319
+2023;Mercedes-Benz;CLK-Class;Coupe;3010000;1;2;315
+2024;Mercedes-Benz;CLK-Class;Coupe, Convertible;3017000;4;2;131
+2019;Mercedes-Benz;CLS;Sedan;3024000;2;4;298
+2007;Mercedes-Benz;CLS-Class;Coupe;3031000;4;1;278
+2008;Mercedes-Benz;CLS-Class;Coupe;3038000;3;2;148
+2008;Mercedes-Benz;CLS-Class;Coupe;3045000;3;5;195
+2011;Mercedes-Benz;CLS-Class;Coupe;3052000;4;4;131
+2012;Mercedes-Benz;CLS-Class;Coupe;3059000;4;1;239
+2014;Mercedes-Benz;CLS-Class;Coupe;3066000;3;1;168
+2014;Mercedes-Benz;CLS-Class;Coupe;3073000;2;5;168
+2014;Mercedes-Benz;CLS-Class;Coupe;3080000;2;6;253
+2015;Mercedes-Benz;CLS-Class;Sedan;3087000;3;4;94
+2003;Mercedes-Benz;E-Class;Sedan, Wagon;3094000;3;3;96
+2005;Mercedes-Benz;E-Class;Sedan, Wagon;3101000;2;3;181
+2007;Mercedes-Benz;E-Class;Sedan, Wagon;3108000;3;3;317
+2010;Mercedes-Benz;E-Class;Sedan, Coupe;3115000;3;8;151
+2012;Mercedes-Benz;E-Class;Sedan, Coupe, Convertible, Wagon;3122000;4;8;248
+2020;Mercedes-Benz;E-Class;Coupe, Wagon, Sedan, Convertible;3129000;1;8;179
+2020;Mercedes-Benz;E-Class;Coupe, Convertible, Sedan, Wagon;3136000;4;3;124
+2021;Mercedes-Benz;E-Class;Sedan;3143000;3;8;227
+2025;Mercedes-Benz;E-Class;Sedan, Wagon;3150000;2;3;210
+2025;Mercedes-Benz;E-Class;Sedan, Wagon;3157000;3;6;287
+2002;Mercedes-Benz;G-Class;SUV;3164000;3;9;298
+2003;Mercedes-Benz;G-Class;SUV;3171000;1;6;133
+2008;Mercedes-Benz;G-Class;SUV;3178000;4;6;259
+2009;Mercedes-Benz;G-Class;SUV;3185000;4;8;221
+2009;Mercedes-Benz;G-Class;SUV;3192000;4;8;108
+2011;Mercedes-Benz;G-Class;SUV;3199000;1;9;185
+2011;Mercedes-Benz;G-Class;SUV;3206000;3;7;263
+2012;Mercedes-Benz;G-Class;SUV;3213000;2;8;227
+2014;Mercedes-Benz;G-Class;SUV;3220000;2;3;96
+2015;Mercedes-Benz;G-Class;SUV;3227000;2;7;277
+2015;Mercedes-Benz;G-Class;SUV;3234000;3;6;275
+2016;Mercedes-Benz;G-Class;SUV;3241000;1;3;216
+2017;Mercedes-Benz;G-Class;SUV;3248000;2;3;319
+2018;Mercedes-Benz;G-Class;SUV;3255000;1;8;258
+2018;Mercedes-Benz;G-Class;SUV;3262000;1;6;218
+2017;Mercedes-Benz;GLA;SUV;3269000;1;4;229
+2019;Mercedes-Benz;GLA;SUV;3276000;4;9;274
+2016;Mercedes-Benz;GLC;SUV;3283000;2;3;302
+2016;Mercedes-Benz;GLC;SUV;3290000;3;6;143
+2017;Mercedes-Benz;GLC;SUV;3297000;2;7;210
+2017;Mercedes-Benz;GLC;SUV;3304000;3;5;100
+2018;Mercedes-Benz;GLC;SUV;3311000;3;9;126
+2018;Mercedes-Benz;GLC;SUV;3318000;3;5;180
+2019;Mercedes-Benz;GLC;SUV;3325000;2;3;222
+2018;Mercedes-Benz;GLC Coupe;SUV;3332000;3;2;98
+2009;Mercedes-Benz;GL-Class;SUV;3339000;1;4;135
+2017;Mercedes-Benz;GLE;SUV;3346000;3;9;179
+2018;Mercedes-Benz;GLE;SUV;3353000;3;7;136
+2018;Mercedes-Benz;GLE;SUV;3360000;3;4;188
+2011;Mercedes-Benz;GLK-Class;SUV;3367000;2;5;194
+2011;Mercedes-Benz;GLK-Class;SUV;3374000;2;7;216
+2011;Mercedes-Benz;GLK-Class;SUV;3381000;1;4;170
+2014;Mercedes-Benz;GLK-Class;SUV;3388000;1;6;286
+2015;Mercedes-Benz;GLK-Class;SUV;3395000;2;4;307
+2019;Mercedes-Benz;GLS;SUV;3402000;2;5;230
+2020;Mercedes-Benz;GLS;SUV;3409000;2;2;280
+2001;Mercedes-Benz;M-Class;SUV;3416000;3;6;252
+2002;Mercedes-Benz;M-Class;SUV;3423000;2;1;183
+2005;Mercedes-Benz;M-Class;SUV;3430000;1;5;156
+2007;Mercedes-Benz;M-Class;SUV;3437000;1;5;251
+2017;Mercedes-Benz;Mercedes-AMG C-Class;Convertible, Sedan, Coupe;3444000;4;2;166
+2016;Mercedes-Benz;Mercedes-AMG CLA;Sedan;3451000;3;1;131
+2017;Mercedes-Benz;Mercedes-AMG CLA;Sedan;3458000;4;2;149
+2017;Mercedes-Benz;Mercedes-AMG CLA;Sedan;3465000;2;2;161
+2019;Mercedes-Benz;Mercedes-AMG CLA;Sedan;3472000;4;3;91
+2019;Mercedes-Benz;Mercedes-AMG CLA;Sedan;3479000;4;3;241
+2019;Mercedes-Benz;Mercedes-AMG CLA;Sedan;3486000;3;5;173
+2017;Mercedes-Benz;Mercedes-AMG E-Class;Sedan;3493000;2;7;211
+2018;Mercedes-Benz;Mercedes-AMG E-Class;Sedan, Wagon;3500000;4;3;122
+2018;Mercedes-Benz;Mercedes-AMG E-Class;Sedan, Wagon;3507000;1;5;262
+2019;Mercedes-Benz;Mercedes-AMG E-Class;Coupe, Convertible, Sedan, Wagon;3514000;3;7;153
+2017;Mercedes-Benz;Mercedes-AMG G-Class;SUV;3521000;2;2;187
+2018;Mercedes-Benz;Mercedes-AMG G-Class;SUV;3528000;1;2;284
+2018;Mercedes-Benz;Mercedes-AMG G-Class;SUV;3535000;4;3;194
+2018;Mercedes-Benz;Mercedes-AMG GLA;SUV;3542000;4;6;150
+2018;Mercedes-Benz;Mercedes-AMG GLA;SUV;3549000;3;7;108
+2019;Mercedes-Benz;Mercedes-AMG GLA;SUV;3556000;2;9;121
+2017;Mercedes-Benz;Mercedes-AMG GLC;SUV;3563000;3;7;295
+2019;Mercedes-Benz;Mercedes-AMG GLC;SUV;3570000;4;9;208
+2017;Mercedes-Benz;Mercedes-AMG GLC Coupe;SUV;3577000;1;6;95
+2019;Mercedes-Benz;Mercedes-AMG GLC Coupe;SUV;3584000;2;3;136
+2016;Mercedes-Benz;Mercedes-AMG GLE;SUV;3591000;2;2;218
+2018;Mercedes-Benz;Mercedes-AMG GLE Coupe;SUV;3598000;1;2;185
+2019;Mercedes-Benz;Mercedes-AMG S-Class;Sedan, Coupe, Convertible;3605000;1;8;210
+2017;Mercedes-Benz;Mercedes-AMG SL;Convertible;3612000;1;1;140
+2018;Mercedes-Benz;Mercedes-AMG SL;Convertible;3619000;2;8;301
+2019;Mercedes-Benz;Mercedes-AMG SLC;Convertible;3626000;1;6;234
+2019;Mercedes-Benz;Mercedes-AMG SLC;Convertible;3633000;1;1;162
+2018;Mercedes-Benz;Mercedes-Maybach S-Class;Sedan;3640000;2;3;250
+2019;Mercedes-Benz;Mercedes-Maybach S-Class;Sedan;3647000;2;4;286
+2016;Mercedes-Benz;Metris Cargo;Van/Minivan;3654000;4;5;124
+2017;Mercedes-Benz;Metris Cargo;Van/Minivan;3661000;2;8;263
+2018;Mercedes-Benz;Metris Cargo;Van/Minivan;3668000;1;3;276
+2019;Mercedes-Benz;Metris Cargo;Van/Minivan;3675000;4;4;137
+2017;Mercedes-Benz;Metris WORKER Cargo;Van/Minivan;3682000;2;8;219
+2017;Mercedes-Benz;Metris WORKER Cargo;Van/Minivan;3689000;2;7;139
+2017;Mercedes-Benz;Metris WORKER Passenger;Van/Minivan;3696000;3;7;224
+2017;Mercedes-Benz;Metris WORKER Passenger;Van/Minivan;3703000;4;1;315
+2018;Mercedes-Benz;Metris WORKER Passenger;Van/Minivan;3710000;1;5;178
+2008;Mercedes-Benz;R-Class;Wagon;3717000;1;8;201
+2010;Mercedes-Benz;R-Class;Wagon;3724000;2;9;140
+2010;Mercedes-Benz;R-Class;Wagon;3731000;3;4;291
+2010;Mercedes-Benz;R-Class;Wagon;3738000;2;5;224
+2012;Mercedes-Benz;R-Class;Wagon;3745000;1;9;103
+2002;Mercedes-Benz;S-Class;Sedan;3752000;4;7;130
+2003;Mercedes-Benz;S-Class;Sedan;3759000;3;5;165
+2003;Mercedes-Benz;S-Class;Sedan;3766000;1;9;234
+2007;Mercedes-Benz;S-Class;Sedan;3773000;2;8;271
+2008;Mercedes-Benz;S-Class;Sedan;3780000;3;3;106
+2012;Mercedes-Benz;S-Class;Sedan;3787000;4;7;277
+2013;Mercedes-Benz;S-Class;Sedan;3794000;1;3;112
+2014;Mercedes-Benz;S-Class;Sedan;3801000;1;9;295
+2016;Mercedes-Benz;S-Class;Sedan, Coupe;3808000;4;9;308
+2016;Mercedes-Benz;S-Class;Sedan, Coupe;3815000;3;9;185
+2018;Mercedes-Benz;S-Class;Sedan, Coupe, Convertible;3822000;4;7;102
+2019;Mercedes-Benz;S-Class;Coupe, Sedan, Convertible;3829000;2;8;292
+2021;Mercedes-Benz;S-Class;Sedan, Coupe;3836000;3;6;188
+2021;Mercedes-Benz;S-Class;Sedan, Coupe;3843000;2;9;229
+2021;Mercedes-Benz;S-Class;Sedan, Coupe;3850000;2;8;286
+2023;Mercedes-Benz;S-Class;Sedan;3857000;2;2;127
+2024;Mercedes-Benz;S-Class;Sedan;3864000;2;2;311
+2016;Mercedes-Benz;SL;Convertible;3871000;4;8;236
+2016;Mercedes-Benz;SL;Convertible;3878000;2;8;256
+2018;Mercedes-Benz;SL;Convertible;3885000;3;3;218
+2003;Mercedes-Benz;SL-Class;Convertible;3892000;3;2;156
+2004;Mercedes-Benz;SL-Class;Convertible;3899000;4;8;101
+2007;Mercedes-Benz;SL-Class;Convertible;3906000;2;3;282
+2007;Mercedes-Benz;SL-Class;Convertible;3913000;2;1;165
+2009;Mercedes-Benz;SL-Class;Convertible;3920000;4;3;162
+2011;Mercedes-Benz;SL-Class;Convertible;3927000;4;7;251
+2013;Mercedes-Benz;SL-Class;Convertible;3934000;1;5;141
+2013;Mercedes-Benz;SL-Class;Convertible;3941000;1;7;107
+2020;Mercedes-Benz;SL-Class;Convertible;3948000;2;2;313
+2020;Mercedes-Benz;SL-Class;Convertible;3955000;4;3;116
+2025;Mercedes-Benz;SL-Class;Convertible;3962000;4;4;144
+2001;Mercedes-Benz;SLK-Class;Convertible;3969000;3;7;179
+2004;Mercedes-Benz;SLK-Class;Convertible;3976000;3;9;237
+2006;Mercedes-Benz;SLK-Class;Convertible;3983000;1;8;275
+2012;Mercedes-Benz;SLK-Class;Convertible;3990000;4;5;160
+2013;Mercedes-Benz;SLK-Class;Convertible;3997000;1;3;256
+2007;Mercedes-Benz;SLR McLaren;Coupe;4004000;3;1;296
+2007;Mercedes-Benz;SLR McLaren;Coupe;4011000;1;5;306
+2007;Mercedes-Benz;SLR McLaren;Coupe;4018000;1;1;236
+2007;Mercedes-Benz;SLR McLaren;Coupe;4025000;2;9;225
+2008;Mercedes-Benz;SLR McLaren;Convertible;4032000;4;3;168
+2009;Mercedes-Benz;SLR McLaren;Convertible;4039000;3;8;138
+2011;Mercedes-Benz;Sprinter 2500 Cargo;Van/Minivan;4046000;2;3;148
+2012;Mercedes-Benz;Sprinter 2500 Cargo;Van/Minivan;4053000;3;4;207
+2012;Mercedes-Benz;Sprinter 2500 Cargo;Van/Minivan;4060000;1;8;116
+2018;Mercedes-Benz;Sprinter 2500 Cargo;Van/Minivan;4067000;2;3;100
+2011;Mercedes-Benz;Sprinter 2500 Crew;Van/Minivan;4074000;3;9;219
+2011;Mercedes-Benz;Sprinter 2500 Crew;Van/Minivan;4081000;2;4;251
+2016;Mercedes-Benz;Sprinter 2500 Crew;Van/Minivan;4088000;3;9;137
+2016;Mercedes-Benz;Sprinter 2500 Crew;Van/Minivan;4095000;4;9;298
+2017;Mercedes-Benz;Sprinter 2500 Crew;Van/Minivan;4102000;3;2;101
+2018;Mercedes-Benz;Sprinter 2500 Crew;Van/Minivan;4109000;4;5;180
+2013;Mercedes-Benz;Sprinter 2500 Passenger;Van/Minivan;4116000;4;2;132
+2015;Mercedes-Benz;Sprinter 2500 Passenger;Van/Minivan;4123000;2;1;141
+2016;Mercedes-Benz;Sprinter 2500 Passenger;Van/Minivan;4130000;1;2;130
+2016;Mercedes-Benz;Sprinter 2500 Passenger;Van/Minivan;4137000;2;3;269
+2014;Mercedes-Benz;Sprinter 3500 Cargo;Van/Minivan;4144000;4;8;151
+2014;Mercedes-Benz;Sprinter 3500 Cargo;Van/Minivan;4151000;4;7;100
+2017;Mercedes-Benz;Sprinter 3500 XD Cargo;Van/Minivan;4158000;4;1;240
+2017;Mercedes-Benz;Sprinter 3500 XD Cargo;Van/Minivan;4165000;3;8;243
+2018;Mercedes-Benz;Sprinter 3500 XD Cargo;Van/Minivan;4172000;4;7;172
+2017;Mercedes-Benz;Sprinter WORKER Cargo;Van/Minivan;4179000;4;2;110
+2017;Mercedes-Benz;Sprinter WORKER Passenger;Van/Minivan;4186000;3;7;307
+2017;Mercedes-Benz;Sprinter WORKER Passenger;Van/Minivan;4193000;3;4;157
+2009;MINI;Clubman;Hatchback;4200000;2;3;256
+2010;MINI;Clubman;Hatchback;4207000;2;8;259
+2012;MINI;Clubman;Hatchback;4214000;2;6;234
+2013;MINI;Clubman;Hatchback;4221000;1;4;91
+2013;MINI;Clubman;Hatchback;4228000;1;8;198
+2014;MINI;Clubman;Hatchback;4235000;1;9;248
+2017;MINI;Clubman;Hatchback;4242000;1;3;250
+2005;MINI;Convertible;Convertible;4249000;2;3;315
+2006;MINI;Convertible;Convertible;4256000;3;7;103
+2008;MINI;Convertible;Convertible;4263000;4;3;167
+2008;MINI;Convertible;Convertible;4270000;2;5;298
+2011;MINI;Convertible;Convertible;4277000;4;1;277
+2012;MINI;Convertible;Convertible;4284000;1;3;193
+2016;MINI;Convertible;Convertible;4291000;4;2;201
+2017;MINI;Convertible;Convertible;4298000;3;7;180
+2018;MINI;Convertible;Convertible;4305000;1;8;309
+2018;MINI;Convertible;Convertible;4312000;4;9;146
+2019;MINI;Convertible;Convertible;4319000;4;1;250
+2004;MINI;Cooper;Hatchback;4326000;1;2;313
+2005;MINI;Cooper;Hatchback;4333000;2;2;184
+2005;MINI;Cooper;Hatchback;4340000;2;3;132
+2014;MINI;Countryman;Hatchback;4347000;4;8;250
+2015;MINI;Countryman;Hatchback;4354000;3;6;120
+2016;MINI;Countryman;SUV;4361000;3;2;166
+2012;MINI;Coupe;Coupe;4368000;3;7;264
+2012;MINI;Coupe;Coupe;4375000;1;7;241
+2011;MINI;Hardtop;Hatchback;4382000;4;9;92
+2012;MINI;Hardtop;Hatchback;4389000;4;7;97
+2014;MINI;Hardtop;Hatchback;4396000;2;9;315
+2014;MINI;Hardtop;Hatchback;4403000;1;1;238
+2014;MINI;Hardtop;Hatchback;4410000;3;4;160
+2017;MINI;Hardtop 2 Door;Hatchback;4417000;1;5;266
+2018;MINI;Hardtop 2 Door;Hatchback;4424000;1;7;115
+2019;MINI;Hardtop 2 Door;Hatchback;4431000;4;8;317
+2017;MINI;Hardtop 4 Door;Hatchback;4438000;3;6;225
+2014;MINI;Paceman;Hatchback;4445000;3;6;299
+2015;MINI;Paceman;Hatchback;4452000;3;3;142
+2013;MINI;Roadster;Convertible;4459000;2;1;285
+2014;MINI;Roadster;Convertible;4466000;4;6;318
+2014;MINI;Roadster;Convertible;4473000;1;4;237
+2017;Mitsubishi;3000GT;Hatchback;4480000;2;9;238
+2021;Mitsubishi;3000GT;Coupe, Convertible;4487000;1;4;163
+2022;Mitsubishi;3000GT;Hatchback;4494000;1;7;221
+2024;Mitsubishi;3000GT;Hatchback;4501000;1;9;147
+2003;Mitsubishi;Diamante;Sedan;4508000;1;7;271
+2018;Mitsubishi;Diamante;Sedan, Wagon;4515000;3;3;267
+2023;Mitsubishi;Diamante;Sedan;4522000;4;1;104
+2024;Mitsubishi;Diamante;Sedan;4529000;1;3;191
+2001;Mitsubishi;Eclipse;Hatchback, Convertible;4536000;4;4;149
+2002;Mitsubishi;Eclipse;Coupe, Convertible;4543000;4;4;295
+2002;Mitsubishi;Eclipse;Coupe, Convertible;4550000;4;7;134
+2005;Mitsubishi;Eclipse;Coupe, Convertible;4557000;2;6;139
+2005;Mitsubishi;Eclipse;Coupe, Convertible;4564000;3;7;219
+2006;Mitsubishi;Eclipse;Coupe;4571000;2;6;145
+2006;Mitsubishi;Eclipse;Coupe;4578000;3;9;195
+2009;Mitsubishi;Eclipse;Coupe, Convertible;4585000;4;5;149
+2011;Mitsubishi;Eclipse;Coupe, Convertible;4592000;4;6;247
+2017;Mitsubishi;Eclipse;Hatchback;4599000;4;4;149
+2017;Mitsubishi;Eclipse;Hatchback;4606000;4;6;294
+2021;Mitsubishi;Eclipse;Hatchback, Convertible;4613000;2;5;127
+2022;Mitsubishi;Eclipse;Coupe, Convertible;4620000;2;3;253
+2018;Mitsubishi;Eclipse Cross;SUV;4627000;4;5;194
+2019;Mitsubishi;Eclipse Cross;SUV;4634000;2;6;132
+2005;Mitsubishi;Endeavor;SUV;4641000;3;1;226
+2010;Mitsubishi;Endeavor;SUV;4648000;1;6;120
+2019;Mitsubishi;Expo;Wagon;4655000;3;1;175
+2020;Mitsubishi;Expo;Wagon;4662000;1;4;141
+2020;Mitsubishi;Expo;Wagon;4669000;2;9;221
+2001;Mitsubishi;Galant;Sedan;4676000;4;5;109
+2002;Mitsubishi;Galant;Sedan;4683000;3;8;220
+2007;Mitsubishi;Galant;Sedan;4690000;4;7;128
+2007;Mitsubishi;Galant;Sedan;4697000;1;5;266
+2009;Mitsubishi;Galant;Sedan;4704000;4;6;242
+2009;Mitsubishi;Galant;Sedan;4711000;1;5;151
+2012;Mitsubishi;Galant;Sedan;4718000;1;5;296
+2017;Mitsubishi;Galant;Sedan;4725000;1;9;111
+2012;Mitsubishi;i-MiEV;Hatchback;4732000;2;4;169
+2014;Mitsubishi;i-MiEV;Hatchback;4739000;4;9;217
+2004;Mitsubishi;Lancer;Sedan, Wagon;4746000;3;1;113
+2004;Mitsubishi;Lancer;Sedan, Wagon;4753000;4;9;214
+2006;Mitsubishi;Lancer;Sedan;4760000;2;8;291
+2010;Mitsubishi;Lancer;Sedan, Hatchback;4767000;1;8;272
+2010;Mitsubishi;Lancer;Sedan, Hatchback;4774000;2;6;217
+2014;Mitsubishi;Lancer;Sedan, Hatchback;4781000;1;7;213
+2015;Mitsubishi;Lancer;Sedan;4788000;4;5;218
+2017;Mitsubishi;Mighty Max Macro Cab;Pickup;4795000;3;5;140
+2019;Mitsubishi;Mighty Max Macro Cab;Pickup;4802000;3;5;219
+2019;Mitsubishi;Mighty Max Macro Cab;Pickup;4809000;3;4;129
+2019;Mitsubishi;Mighty Max Macro Cab;Pickup;4816000;3;5;146
+2019;Mitsubishi;Mighty Max Regular Cab;Pickup;4823000;4;6;309
+2021;Mitsubishi;Mighty Max Regular Cab;Pickup;4830000;1;8;185
+2014;Mitsubishi;Mirage;Hatchback;4837000;3;1;191
+2014;Mitsubishi;Mirage;Hatchback;4844000;2;7;237
+2017;Mitsubishi;Mirage;Hatchback;4851000;3;6;159
+2017;Mitsubishi;Mirage;Hatchback, Sedan;4858000;3;3;187
+2017;Mitsubishi;Mirage;Hatchback, Sedan;4865000;1;9;301
+2017;Mitsubishi;Mirage;Hatchback, Sedan;4872000;3;5;227
+2018;Mitsubishi;Mirage;Sedan, Coupe;4879000;4;7;202
+2018;Mitsubishi;Mirage;Hatchback;4886000;1;8;91
+2018;Mitsubishi;Mirage;Hatchback;4893000;3;4;259
+2018;Mitsubishi;Mirage;Sedan, Coupe;4900000;4;2;256
+2018;Mitsubishi;Mirage;Hatchback;4907000;4;6;253
+2019;Mitsubishi;Mirage;Hatchback;4914000;2;1;298
+2019;Mitsubishi;Mirage;Hatchback;4921000;3;5;173
+2020;Mitsubishi;Mirage;Hatchback;4928000;2;9;243
+2018;Mitsubishi;Mirage G4;Sedan;4935000;2;4;280
+2002;Mitsubishi;Montero;SUV;4942000;3;3;121
+2004;Mitsubishi;Montero;SUV;4949000;4;3;250
+2005;Mitsubishi;Montero;SUV;4956000;2;1;246
+2017;Mitsubishi;Montero;SUV;4963000;2;4;187
+2020;Mitsubishi;Montero;SUV;4970000;2;3;234
+2021;Mitsubishi;Montero;SUV;4977000;2;2;214
+2022;Mitsubishi;Montero;SUV;4984000;3;6;183
+2022;Mitsubishi;Montero;SUV;4991000;2;7;262
+2023;Mitsubishi;Montero;SUV;4998000;2;7;191
+2023;Mitsubishi;Montero;SUV;5005000;3;3;140
+2003;Mitsubishi;Montero Sport;SUV;5012000;2;7;124
+2003;Mitsubishi;Montero Sport;SUV;5019000;2;1;278
+2023;Mitsubishi;Montero Sport;SUV;5026000;3;4;209
+2023;Mitsubishi;Montero Sport;SUV;5033000;1;9;273
+2025;Mitsubishi;Montero Sport;SUV;5040000;4;8;104
+2025;Mitsubishi;Montero Sport;SUV;5047000;3;4;140
+2025;Mitsubishi;Montero Sport;SUV;5054000;1;6;291
+2004;Mitsubishi;Outlander;SUV;5061000;2;3;271
+2007;Mitsubishi;Outlander;SUV;5068000;4;6;98
+2008;Mitsubishi;Outlander;SUV;5075000;3;8;240
+2009;Mitsubishi;Outlander;SUV;5082000;4;9;182
+2009;Mitsubishi;Outlander;SUV;5089000;2;7;203
+2009;Mitsubishi;Outlander;SUV;5096000;1;7;132
+2009;Mitsubishi;Outlander;SUV;5103000;1;5;158
+2013;Mitsubishi;Outlander;SUV;5110000;3;3;182
+2016;Mitsubishi;Outlander;SUV;5117000;3;7;295
+2018;Mitsubishi;Outlander;SUV;5124000;3;5;276
+2018;Mitsubishi;Outlander;SUV;5131000;2;6;106
+2012;Mitsubishi;Outlander Sport;SUV;5138000;1;2;145
+2013;Mitsubishi;Outlander Sport;SUV;5145000;1;6;158
+2017;Mitsubishi;Outlander Sport;SUV;5152000;4;7;232
+2017;Mitsubishi;Outlander Sport;SUV;5159000;4;8;97
+2017;Mitsubishi;Outlander Sport;SUV;5166000;1;1;314
+2019;Mitsubishi;Outlander Sport;SUV;5173000;4;6;256
+2006;Mitsubishi;Raider Double Cab;Pickup;5180000;3;7;289
+2008;Mitsubishi;Raider Extended Cab;Pickup;5187000;3;2;109
+2009;Mitsubishi;Raider Extended Cab;Pickup;5194000;4;5;181
+2022;Nissan;200SX;Coupe;5201000;3;4;293
+2019;Nissan;240SX;Convertible;5208000;4;2;116
+2020;Nissan;240SX;Coupe;5215000;2;1;312
+2021;Nissan;240SX;Coupe;5222000;1;9;185
+2022;Nissan;240SX;Coupe;5229000;4;8;296
+2017;Nissan;300ZX;Hatchback;5236000;2;1;311
+2017;Nissan;300ZX;Hatchback;5243000;3;1;236
+2018;Nissan;300ZX;Hatchback, Convertible;5250000;3;3;186
+2018;Nissan;300ZX;Hatchback, Convertible;5257000;1;4;166
+2018;Nissan;300ZX;Hatchback, Convertible;5264000;3;5;317
+2004;Nissan;350Z;Coupe, Convertible;5271000;4;5;191
+2005;Nissan;350Z;Coupe, Convertible;5278000;3;9;318
+2006;Nissan;350Z;Convertible, Coupe;5285000;4;1;170
+2006;Nissan;350Z;Convertible, Coupe;5292000;4;6;116
+2007;Nissan;350Z;Coupe, Convertible;5299000;1;2;291
+2007;Nissan;350Z;Coupe, Convertible;5306000;3;1;108
+2009;Nissan;350Z;Convertible;5313000;3;6;164
+2009;Nissan;350Z;Convertible;5320000;3;4;211
+2011;Nissan;370Z;Coupe, Convertible;5327000;3;6;210
+2014;Nissan;370Z;Coupe, Convertible;5334000;4;6;92
+2016;Nissan;370Z;Coupe, Convertible;5341000;1;2;223
+2016;Nissan;370Z;Coupe, Convertible;5348000;1;7;159
+2016;Nissan;370Z;Coupe, Convertible;5355000;3;1;258
+2017;Nissan;370Z;Coupe, Convertible;5362000;2;7;101
+2004;Nissan;Altima;Sedan;5369000;2;2;286
+2010;Nissan;Altima;Sedan, Coupe;5376000;1;4;294
+2013;Nissan;Altima;Sedan, Coupe;5383000;4;8;224
+2017;Nissan;Altima;Sedan;5390000;3;7;290
+2018;Nissan;Altima;Sedan;5397000;4;7;198
+2018;Nissan;Altima;Sedan;5404000;2;7;304
+2018;Nissan;Altima;Sedan;5411000;1;9;182
+2019;Nissan;Altima;Sedan;5418000;4;2;244
+2019;Nissan;Altima;Sedan;5425000;3;2;257
+2023;Nissan;Altima;Sedan;5432000;3;1;231
+2023;Nissan;Altima;Sedan;5439000;1;3;312
+2023;Nissan;Altima;Sedan;5446000;1;8;280
+2005;Nissan;Armada;SUV;5453000;1;6;192
+2006;Nissan;Armada;SUV;5460000;1;4;153
+2006;Nissan;Armada;SUV;5467000;2;3;96
+2008;Nissan;Armada;SUV;5474000;3;5;158
+2010;Nissan;Armada;SUV;5481000;4;1;116
+2011;Nissan;Armada;SUV;5488000;4;3;112
+2012;Nissan;Armada;SUV;5495000;2;1;259
+2014;Nissan;Armada;SUV;5502000;2;7;97
+2018;Nissan;Armada;SUV;5509000;1;8;205
+2019;Nissan;Armada;SUV;5516000;4;7;213
+2019;Nissan;Armada;SUV;5523000;2;1;134
+2020;Nissan;Armada;SUV;5530000;1;3;172
+2009;Nissan;cube;Wagon;5537000;1;6;260
+2010;Nissan;cube;Wagon;5544000;4;5;306
+2010;Nissan;cube;Wagon;5551000;1;9;294
+2011;Nissan;cube;Wagon;5558000;2;2;105
+2012;Nissan;cube;Wagon;5565000;2;5;260
+2013;Nissan;cube;Wagon;5572000;3;4;317
+2014;Nissan;cube;Wagon;5579000;1;4;293
+2004;Nissan;Frontier Crew Cab;Pickup;5586000;1;2;149
+2004;Nissan;Frontier Crew Cab;Pickup;5593000;1;7;158
+2004;Nissan;Frontier Crew Cab;Pickup;5600000;4;1;127
+2009;Nissan;Frontier Crew Cab;Pickup;5607000;3;9;289
+2012;Nissan;Frontier Crew Cab;Pickup;5614000;3;6;159
+2013;Nissan;Frontier Crew Cab;Pickup;5621000;1;3;260
+2017;Nissan;Frontier Crew Cab;Pickup;5628000;2;2;175
+2019;Nissan;Frontier Crew Cab;Pickup;5635000;4;3;201
+2025;Nissan;Frontier Crew Cab;Pickup;5642000;2;8;211
+2003;Nissan;Frontier King Cab;Pickup;5649000;3;6;124
+2004;Nissan;Frontier King Cab;Pickup;5656000;3;9;205
+2004;Nissan;Frontier King Cab;Pickup;5663000;1;3;287
+2008;Nissan;Frontier King Cab;Pickup;5670000;4;9;214
+2008;Nissan;Frontier King Cab;Pickup;5677000;4;9;111
+2010;Nissan;Frontier King Cab;Pickup;5684000;1;1;314
+2011;Nissan;Frontier King Cab;Pickup;5691000;1;5;316
+2014;Nissan;Frontier King Cab;Pickup;5698000;4;3;209
+2014;Nissan;Frontier King Cab;Pickup;5705000;4;4;168
+2015;Nissan;Frontier King Cab;Pickup;5712000;4;2;258
+2016;Nissan;Frontier King Cab;Pickup;5719000;4;7;206
+2016;Nissan;Frontier King Cab;Pickup;5726000;3;6;255
+2025;Nissan;Frontier King Cab;Pickup;5733000;1;1;225
+2010;Nissan;GT-R;Coupe;5740000;3;1;259
+2012;Nissan;GT-R;Coupe;5747000;4;1;201
+2015;Nissan;GT-R;Coupe;5754000;4;6;132
+2015;Nissan;GT-R;Coupe;5761000;1;2;150
+2015;Nissan;GT-R;Coupe;5768000;1;5;242
+2016;Nissan;GT-R;Coupe;5775000;4;7;231
+2018;Nissan;GT-R;Coupe;5782000;1;1;290
+2020;Nissan;GT-R;Coupe;5789000;3;4;160
+2011;Nissan;JUKE;SUV;5796000;4;7;297
+2012;Nissan;JUKE;SUV;5803000;3;9;301
+2012;Nissan;JUKE;SUV;5810000;3;9;211
+2014;Nissan;JUKE;SUV;5817000;2;7;278
+2016;Nissan;JUKE;SUV;5824000;1;1;248
+2019;Nissan;King Cab;Pickup;5831000;2;6;293
+2013;Nissan;LEAF;Hatchback;5838000;2;3;280
+2015;Nissan;LEAF;Hatchback;5845000;3;1;205
+2018;Nissan;LEAF;Hatchback;5852000;2;6;245
+2018;Nissan;LEAF;Hatchback;5859000;3;5;228
+2001;Nissan;Maxima;Sedan;5866000;4;6;102
+2006;Nissan;Maxima;Sedan;5873000;3;7;218
+2008;Nissan;Maxima;Sedan;5880000;2;6;138
+2009;Nissan;Maxima;Sedan;5887000;2;8;285
+2012;Nissan;Maxima;Sedan;5894000;1;5;223
+2014;Nissan;Maxima;Sedan;5901000;2;2;206
+2016;Nissan;Maxima;Sedan;5908000;1;3;102
+2016;Nissan;Maxima;Sedan;5915000;2;2;252
+2017;Nissan;Maxima;Sedan;5922000;2;5;256
+2018;Nissan;Maxima;Sedan;5929000;2;6;169
+2018;Nissan;Maxima;Sedan;5936000;3;4;284
+2019;Nissan;Maxima;Sedan;5943000;1;6;119
+2023;Nissan;Maxima;Sedan;5950000;1;5;221
+2023;Nissan;Maxima;Sedan;5957000;3;3;219
+2023;Nissan;Maxima;Sedan;5964000;3;4;178
+2005;Nissan;Murano;SUV;5971000;1;9;145
+2006;Nissan;Murano;SUV;5978000;2;3;214
+2007;Nissan;Murano;SUV;5985000;4;4;171
+2011;Nissan;Murano;SUV;5992000;1;3;315
+2012;Nissan;Murano;SUV;5999000;2;4;254
+2012;Nissan;Murano;SUV;6006000;2;6;308
+2013;Nissan;Murano;SUV;6013000;4;2;283
+2015;Nissan;Murano;SUV;6020000;4;2;250
+2016;Nissan;Murano;SUV;6027000;1;1;100
+2017;Nissan;Murano;SUV;6034000;1;2;271
+2018;Nissan;Murano;SUV;6041000;2;1;95
+2019;Nissan;Murano;SUV;6048000;1;5;316
+2020;Nissan;Murano;SUV;6055000;4;9;299
+2014;Nissan;NV1500 Cargo;Van/Minivan;6062000;4;7;165
+2015;Nissan;NV1500 Cargo;Van/Minivan;6069000;3;7;207
+2017;Nissan;NV1500 Cargo;Van/Minivan;6076000;1;7;96
+2017;Nissan;NV1500 Cargo;Van/Minivan;6083000;2;2;264
+2018;Nissan;NV1500 Cargo;Van/Minivan;6090000;2;7;315
+2020;Nissan;NV1500 Cargo;Van/Minivan;6097000;3;4;213
+2013;Nissan;NV200;Van/Minivan;6104000;2;7;128
+2016;Nissan;NV200;Van/Minivan;6111000;4;7;283
+2017;Nissan;NV200;Van/Minivan;6118000;1;8;251
+2018;Nissan;NV200;Van/Minivan;6125000;2;8;308
+2018;Nissan;NV200;Van/Minivan;6132000;3;1;203
+2020;Nissan;NV200;Van/Minivan;6139000;1;4;135
+2020;Nissan;NV200;Van/Minivan;6146000;2;7;197
+2019;Nissan;NV200 Taxi;Van/Minivan;6153000;2;4;245
+2014;Nissan;NV2500 HD Cargo;Van/Minivan;6160000;4;5;223
+2016;Nissan;NV2500 HD Cargo;Van/Minivan;6167000;2;5;160
+2017;Nissan;NV2500 HD Cargo;Van/Minivan;6174000;4;2;243
+2018;Nissan;NV2500 HD Cargo;Van/Minivan;6181000;4;1;151
+2018;Nissan;NV3500 HD Cargo;Van/Minivan;6188000;2;1;249
+2018;Nissan;NV3500 HD Cargo;Van/Minivan;6195000;3;1;251
+2018;Nissan;NV3500 HD Cargo;Van/Minivan;6202000;3;6;184
+2020;Nissan;NV3500 HD Cargo;Van/Minivan;6209000;4;4;145
+2012;Nissan;NV3500 HD Passenger;Van/Minivan;6216000;3;4;109
+2013;Nissan;NV3500 HD Passenger;Van/Minivan;6223000;1;6;214
+2014;Nissan;NV3500 HD Passenger;Van/Minivan;6230000;1;8;178
+2017;Nissan;NV3500 HD Passenger;Van/Minivan;6237000;3;7;203
+2017;Nissan;NV3500 HD Passenger;Van/Minivan;6244000;4;9;173
+2018;Nissan;NV3500 HD Passenger;Van/Minivan;6251000;3;6;242
+2017;Nissan;NX;Hatchback;6258000;2;5;216
+2001;Nissan;Pathfinder;SUV;6265000;2;8;270
+2002;Nissan;Pathfinder;SUV;6272000;2;9;214
+2004;Nissan;Pathfinder;SUV;6279000;4;6;302
+2004;Nissan;Pathfinder;SUV;6286000;2;3;196
+2006;Nissan;Pathfinder;SUV;6293000;1;1;169
+2006;Nissan;Pathfinder;SUV;6300000;2;3;199
+2006;Nissan;Pathfinder;SUV;6307000;4;8;130
+2007;Nissan;Pathfinder;SUV;6314000;1;9;259
+2009;Nissan;Pathfinder;SUV;6321000;4;1;314
+2015;Nissan;Pathfinder;SUV;6328000;1;7;294
+2017;Nissan;Pathfinder;SUV;6335000;1;4;237
+2018;Nissan;Pathfinder;SUV;6342000;3;5;151
+2018;Nissan;Pathfinder;SUV;6349000;1;2;299
+2019;Nissan;Pathfinder;SUV;6356000;4;2;102
+2019;Nissan;Pathfinder;SUV;6363000;2;8;301
+2020;Nissan;Pathfinder;SUV;6370000;1;3;307
+2020;Nissan;Pathfinder;SUV;6377000;1;8;168
+2024;Nissan;Pathfinder;SUV;6384000;1;6;115
+2001;Nissan;Quest;Van/Minivan;6391000;4;3;144
+2001;Nissan;Quest;Van/Minivan;6398000;2;7;191
+2004;Nissan;Quest;Van/Minivan;6405000;4;3;314
+2005;Nissan;Quest;Van/Minivan;6412000;2;4;150
+2012;Nissan;Quest;Van/Minivan;6419000;3;9;148
+2014;Nissan;Quest;Van/Minivan;6426000;2;7;309
+2015;Nissan;Quest;Van/Minivan;6433000;2;7;201
+2017;Nissan;Quest;Van/Minivan;6440000;2;7;169
+2017;Nissan;Quest;Van/Minivan;6447000;4;7;183
+2018;Nissan;Quest;Van/Minivan;6454000;4;2;95
+2019;Nissan;Quest;Van/Minivan;6461000;3;2;301
+2020;Nissan;Quest;Van/Minivan;6468000;4;2;259
+2022;Nissan;Quest;Van/Minivan;6475000;2;8;214
+2022;Nissan;Quest;Van/Minivan;6482000;2;5;99
+2024;Nissan;Quest;Van/Minivan;6489000;3;9;125
+2025;Nissan;Quest;Van/Minivan;6496000;2;1;296
+2008;Nissan;Rogue;SUV;6503000;3;6;170
+2009;Nissan;Rogue;SUV;6510000;2;9;215
+2011;Nissan;Rogue;SUV;6517000;3;7;116
+2013;Nissan;Rogue;SUV;6524000;2;3;286
+2014;Nissan;Rogue;SUV;6531000;2;2;298
+2014;Nissan;Rogue;SUV;6538000;2;6;115
+2020;Nissan;Rogue;SUV;6545000;3;6;233
+2020;Nissan;Rogue;SUV;6552000;4;1;313
+2015;Nissan;Rogue Select;SUV;6559000;1;1;260
+2019;Nissan;Rogue Sport;SUV;6566000;2;9;128
+2001;Nissan;Sentra;Sedan;6573000;3;2;265
+2001;Nissan;Sentra;Sedan;6580000;1;3;296
+2002;Nissan;Sentra;Sedan;6587000;3;9;132
+2006;Nissan;Sentra;Sedan;6594000;4;6;274
+2009;Nissan;Sentra;Sedan;6601000;1;5;233
+2012;Nissan;Sentra;Sedan;6608000;3;3;140
+2014;Nissan;Sentra;Sedan;6615000;4;4;134
+2018;Nissan;Sentra;Coupe, Sedan;6622000;3;2;279
+2018;Nissan;Sentra;Sedan;6629000;4;9;254
+2019;Nissan;Sentra;Sedan;6636000;2;3;207
+2021;Nissan;Sentra;Sedan;6643000;2;6;122
+2022;Nissan;Sentra;Sedan;6650000;2;4;309
+2023;Nissan;Sentra;Sedan;6657000;2;1;302
+2025;Nissan;Sentra;Sedan;6664000;3;9;305
+2004;Nissan;Titan Crew Cab;Pickup;6671000;1;9;97
+2009;Nissan;Titan Crew Cab;Pickup;6678000;4;7;308
+2011;Nissan;Titan Crew Cab;Pickup;6685000;4;8;210
+2011;Nissan;Titan Crew Cab;Pickup;6692000;1;2;150
+2013;Nissan;Titan Crew Cab;Pickup;6699000;2;7;268
+2013;Nissan;Titan Crew Cab;Pickup;6706000;3;3;176
+2017;Nissan;Titan Crew Cab;Pickup;6713000;4;7;105
+2017;Nissan;Titan Crew Cab;Pickup;6720000;1;2;267
+2019;Nissan;Titan Crew Cab;Pickup;6727000;4;3;176
+2009;Nissan;Titan King Cab;Pickup;6734000;2;5;108
+2010;Nissan;Titan King Cab;Pickup;6741000;2;8;291
+2010;Nissan;Titan King Cab;Pickup;6748000;1;3;142
+2010;Nissan;Titan King Cab;Pickup;6755000;2;9;103
+2012;Nissan;Titan King Cab;Pickup;6762000;3;1;305
+2013;Nissan;Titan King Cab;Pickup;6769000;1;4;135
+2018;Nissan;Titan King Cab;Pickup;6776000;2;8;108
+2018;Nissan;Titan King Cab;Pickup;6783000;3;1;194
+2018;Nissan;TITAN Single Cab;Pickup;6790000;4;4;113
+2019;Nissan;TITAN Single Cab;Pickup;6797000;2;2;319
+2016;Nissan;TITAN XD Crew Cab;Pickup;6804000;3;9;161
+2017;Nissan;TITAN XD Crew Cab;Pickup;6811000;1;1;262
+2017;Nissan;TITAN XD King Cab;Pickup;6818000;4;1;104
+2018;Nissan;TITAN XD King Cab;Pickup;6825000;4;5;148
+2019;Nissan;TITAN XD King Cab;Pickup;6832000;1;8;93
+2017;Nissan;TITAN XD Single Cab;Pickup;6839000;3;8;295
+2008;Nissan;Versa;Sedan, Hatchback;6846000;3;6;238
+2008;Nissan;Versa;Sedan, Hatchback;6853000;3;3;290
+2008;Nissan;Versa;Sedan, Hatchback;6860000;3;6;163
+2008;Nissan;Versa;Sedan, Hatchback;6867000;3;6;190
+2011;Nissan;Versa;Sedan, Hatchback;6874000;4;9;159
+2012;Nissan;Versa;Sedan, Hatchback;6881000;4;6;93
+2015;Nissan;Versa;Sedan, Hatchback;6888000;4;3;237
+2015;Nissan;Versa;Sedan, Hatchback;6895000;3;3;312
+2017;Nissan;Versa;Sedan;6902000;2;2;258
+2018;Nissan;Versa;Sedan;6909000;3;3;306
+2019;Nissan;Versa;Sedan;6916000;3;5;297
+2020;Nissan;Versa;Sedan;6923000;3;8;127
+2020;Nissan;Versa;Sedan;6930000;4;7;242
+2017;Nissan;Versa Note;Hatchback;6937000;3;1;221
+2001;Nissan;Xterra;SUV;6944000;1;6;305
+2006;Nissan;Xterra;SUV;6951000;2;6;215
+2009;Nissan;Xterra;SUV;6958000;1;7;181
+2014;Nissan;Xterra;SUV;6965000;2;5;307
+2015;Nissan;Xterra;SUV;6972000;2;9;169
+2015;Nissan;Xterra;SUV;6979000;4;6;314
+2005;Panoz;Esperante;Coupe, Convertible;6986000;4;9;180
+2001;Porsche;911;Coupe, Convertible;6993000;3;3;134
+2003;Porsche;911;Convertible, Coupe;7000000;2;8;109
+2006;Porsche;911;Coupe, Convertible;7007000;4;5;158
+2007;Porsche;911;Coupe, Convertible;7014000;4;9;297
+2007;Porsche;911;Coupe, Convertible;7021000;1;5;241
+2007;Porsche;911;Coupe, Convertible;7028000;1;8;318
+2009;Porsche;911;Coupe, Convertible;7035000;3;3;254
+2010;Porsche;911;Coupe, Convertible;7042000;2;4;211
+2012;Porsche;911;Coupe, Convertible;7049000;1;9;239
+2020;Porsche;911;Coupe, Convertible;7056000;1;8;315
+2020;Porsche;911;Convertible;7063000;3;9;123
+2023;Porsche;911;Coupe, Convertible;7070000;4;1;294
+2024;Porsche;911;Coupe, Convertible;7077000;2;3;280
+2024;Porsche;911;Coupe, Convertible;7084000;4;7;227
+2019;Porsche;928;Hatchback;7091000;3;5;248
+2019;Porsche;928;Hatchback;7098000;3;3;243
+2019;Porsche;928;Hatchback;7105000;3;3;245
+2019;Porsche;928;Hatchback;7112000;3;3;150
+2018;Porsche;968;Coupe, Convertible;7119000;4;2;240
+2018;Porsche;968;Coupe, Convertible;7126000;1;1;173
+2018;Porsche;968;Coupe, Convertible;7133000;3;9;111
+2020;Porsche;968;Coupe, Convertible;7140000;2;2;218
+2020;Porsche;968;Coupe, Convertible;7147000;3;7;181
+2002;Porsche;Boxster;Convertible;7154000;1;5;117
+2004;Porsche;Boxster;Convertible;7161000;4;7;154
+2005;Porsche;Boxster;Convertible;7168000;1;1;187
+2011;Porsche;Boxster;Convertible;7175000;1;2;303
+2013;Porsche;Boxster;Convertible;7182000;3;4;286
+2014;Porsche;Boxster;Convertible;7189000;3;5;257
+2004;Porsche;Cayenne;SUV;7196000;4;3;254
+2005;Porsche;Cayenne;SUV;7203000;3;4;135
+2005;Porsche;Cayenne;SUV;7210000;2;1;300
+2008;Porsche;Cayenne;SUV;7217000;2;4;168
+2013;Porsche;Cayenne;SUV;7224000;2;2;118
+2015;Porsche;Cayenne;SUV;7231000;3;9;284
+2018;Porsche;Cayenne;SUV;7238000;3;5;149
+2018;Porsche;Cayenne;SUV;7245000;1;2;113
+2006;Porsche;Cayman;Coupe;7252000;1;5;122
+2007;Porsche;Cayman;Coupe;7259000;3;1;127
+2014;Porsche;Cayman;Coupe;7266000;3;4;244
+2016;Porsche;Macan;SUV;7273000;2;7;247
+2018;Porsche;Macan;SUV;7280000;4;8;190
+2020;Porsche;Macan;SUV;7287000;2;7;138
+2013;Porsche;Panamera;Sedan;7294000;1;7;313
+2014;Porsche;Panamera;Sedan;7301000;4;7;252
+2015;Porsche;Panamera;Sedan;7308000;1;2;209
+2015;Porsche;Panamera;Sedan;7315000;3;4;304
+2019;Porsche;Panamera;Sedan;7322000;2;8;98
+2015;Ram;1500 Crew Cab;Pickup;7329000;4;9;94
+2015;Ram;1500 Crew Cab;Pickup;7336000;1;1;210
+2017;Ram;1500 Crew Cab;Pickup;7343000;1;1;185
+2017;Ram;1500 Crew Cab;Pickup;7350000;3;8;90
+2017;Ram;1500 Crew Cab;Pickup;7357000;2;4;218
+2018;Ram;1500 Crew Cab;Pickup;7364000;2;5;138
+2019;Ram;1500 Crew Cab;Pickup;7371000;2;1;178
+2011;Ram;1500 Quad Cab;Pickup;7378000;3;9;156
+2018;Ram;1500 Quad Cab;Pickup;7385000;4;7;254
+2011;Ram;1500 Regular Cab;Pickup;7392000;2;4;206
+2011;Ram;1500 Regular Cab;Pickup;7399000;2;4;234
+2011;Ram;1500 Regular Cab;Pickup;7406000;4;3;171
+2012;Ram;1500 Regular Cab;Pickup;7413000;1;7;269
+2012;Ram;1500 Regular Cab;Pickup;7420000;2;5;103
+2012;Ram;1500 Regular Cab;Pickup;7427000;3;3;147
+2013;Ram;1500 Regular Cab;Pickup;7434000;1;9;257
+2015;Ram;1500 Regular Cab;Pickup;7441000;3;8;301
+2017;Ram;1500 Regular Cab;Pickup;7448000;2;5;302
+2011;Ram;2500 Crew Cab;Pickup;7455000;4;1;289
+2013;Ram;2500 Crew Cab;Pickup;7462000;3;1;267
+2013;Ram;2500 Crew Cab;Pickup;7469000;1;7;95
+2013;Ram;2500 Crew Cab;Pickup;7476000;2;6;286
+2014;Ram;2500 Crew Cab;Pickup;7483000;1;8;260
+2014;Ram;2500 Crew Cab;Pickup;7490000;3;1;119
+2011;Ram;2500 Mega Cab;Pickup;7497000;4;9;141
+2018;Ram;2500 Mega Cab;Pickup;7504000;2;5;159
+2014;Ram;2500 Regular Cab;Pickup;7511000;3;7;314
+2016;Ram;2500 Regular Cab;Pickup;7518000;1;4;300
+2017;Ram;2500 Regular Cab;Pickup;7525000;3;1;161
+2018;Ram;2500 Regular Cab;Pickup;7532000;1;9;280
+2011;Ram;3500 Crew Cab;Pickup;7539000;3;5;174
+2014;Ram;3500 Crew Cab;Pickup;7546000;2;2;280
+2016;Ram;3500 Crew Cab;Pickup;7553000;4;3;179
+2020;Ram;3500 Crew Cab;Pickup;7560000;1;1;127
+2020;Ram;3500 Crew Cab;Pickup;7567000;1;4;204
+2013;Ram;3500 Mega Cab;Pickup;7574000;4;3;315
+2013;Ram;3500 Mega Cab;Pickup;7581000;3;2;287
+2017;Ram;3500 Mega Cab;Pickup;7588000;1;9;209
+2018;Ram;3500 Mega Cab;Pickup;7595000;3;7;217
+2013;Ram;C/V Tradesman;Van/Minivan;7602000;4;7;223
+2014;Ram;C/V Tradesman;Van/Minivan;7609000;4;9;278
+2014;Ram;ProMaster 2500 Cargo;Van/Minivan;7616000;3;5;305
+2015;Ram;ProMaster Cargo Van;Van/Minivan;7623000;1;6;308
+2016;Ram;ProMaster Cargo Van;Van/Minivan;7630000;4;7;254
+2016;Ram;ProMaster Cargo Van;Van/Minivan;7637000;2;1;301
+2017;Ram;ProMaster Cargo Van;Van/Minivan;7644000;1;9;135
+2019;Ram;ProMaster Cargo Van;Van/Minivan;7651000;4;5;274
+2019;Ram;ProMaster Cargo Van;Van/Minivan;7658000;1;7;129
+2017;Ram;ProMaster City;Van/Minivan;7665000;2;4;184
+2016;Rolls-Royce;Dawn;Convertible;7672000;1;7;158
+2018;Rolls-Royce;Dawn;Convertible;7679000;1;9;174
+2010;Rolls-Royce;Ghost;Sedan;7686000;4;4;288
+2011;Rolls-Royce;Ghost;Sedan;7693000;3;4;226
+2013;Rolls-Royce;Ghost;Sedan;7700000;2;3;278
+2014;Rolls-Royce;Ghost;Sedan;7707000;3;7;285
+2017;Rolls-Royce;Ghost;Sedan;7714000;1;6;177
+2018;Rolls-Royce;Ghost;Sedan;7721000;2;7;113
+2006;Rolls-Royce;Phantom;Sedan;7728000;4;1;177
+2006;Rolls-Royce;Phantom;Sedan;7735000;2;9;153
+2008;Rolls-Royce;Phantom;Convertible, Sedan, Coupe;7742000;1;9;156
+2009;Rolls-Royce;Phantom;Convertible, Coupe, Sedan;7749000;3;7;301
+2009;Rolls-Royce;Phantom;Convertible, Coupe, Sedan;7756000;3;8;103
+2009;Rolls-Royce;Phantom;Convertible, Coupe, Sedan;7763000;3;8;292
+2009;Rolls-Royce;Phantom;Convertible, Coupe, Sedan;7770000;2;6;316
+2010;Rolls-Royce;Phantom;Convertible, Sedan, Coupe;7777000;4;8;301
+2014;Rolls-Royce;Phantom;Sedan, Coupe, Convertible;7784000;3;9;281
+2014;Rolls-Royce;Phantom;Sedan, Coupe, Convertible;7791000;1;9;267
+2014;Rolls-Royce;Wraith;Coupe;7798000;4;7;260
+2014;Rolls-Royce;Wraith;Coupe;7805000;2;6;293
+2015;Rolls-Royce;Wraith;Coupe;7812000;3;8;133
+2017;Saab;900;Sedan, Hatchback, Convertible;7819000;4;2;100
+2017;Saab;900;Sedan, Hatchback, Convertible;7826000;4;5;94
+2018;Saab;900;Hatchback, Sedan, Convertible;7833000;4;4;94
+2020;Saab;900;Hatchback, Convertible;7840000;3;3;313
+2023;Saab;900;Hatchback, Convertible;7847000;4;1;113
+2023;Saab;900;Hatchback, Convertible;7854000;1;8;272
+2021;Saab;9000;Hatchback;7861000;2;1;291
+2021;Saab;9000;Hatchback;7868000;3;4;251
+2023;Saab;9000;Hatchback;7875000;4;3;103
+2023;Saab;9000;Hatchback;7882000;3;8;270
+2003;Saab;3-Sep;Convertible, Sedan;7889000;3;8;308
+2007;Saab;3-Sep;Wagon, Sedan, Convertible;7896000;3;6;256
+2009;Saab;3-Sep;Sedan, Convertible, Wagon;7903000;1;8;266
+2024;Saab;3-Sep;Hatchback, Convertible;7910000;1;8;273
+2024;Saab;3-Sep;Hatchback, Convertible;7917000;2;6;224
+2025;Saab;3-Sep;Hatchback, Convertible;7924000;1;2;148
+2004;Saab;5-Sep;Wagon, Sedan;7931000;3;3;195
+2007;Saab;5-Sep;Sedan, Wagon;7938000;1;1;261
+2008;Saab;5-Sep;Sedan, Wagon;7945000;1;5;235
+2008;Saab;5-Sep;Sedan, Wagon;7952000;1;8;104
+2009;Saab;5-Sep;Sedan, Wagon;7959000;1;6;136
+2011;Saab;5-Sep;Sedan;7966000;2;2;240
+2011;Saab;5-Sep;Sedan;7973000;2;9;312
+2005;Saab;9-2X;Wagon;7980000;1;6;140
+2006;Saab;9-7X;SUV;7987000;2;4;201
+2008;Saturn;Astra;Hatchback;7994000;4;4;121
+2003;Saturn;Ion;Sedan, Coupe;8001000;1;3;157
+2004;Saturn;Ion;Sedan, Coupe;8008000;2;1;301
+2006;Saturn;Ion;Sedan, Coupe;8015000;3;6;277
+2007;Saturn;Ion;Sedan, Coupe;8022000;1;9;164
+2003;Saturn;L-Series;Sedan, Wagon;8029000;2;1;207
+2004;Saturn;L-Series;Sedan, Wagon;8036000;4;2;226
+2007;Saturn;Outlook;SUV;8043000;4;4;111
+2007;Saturn;SKY;Convertible;8050000;2;2;261
+2001;Saturn;S-Series;Coupe, Sedan, Wagon;8057000;4;1;168
+2017;Saturn;S-Series;Coupe, Sedan;8064000;2;9;297
+2019;Saturn;S-Series;Coupe, Sedan, Wagon;8071000;4;9;219
+2019;Saturn;S-Series;Coupe, Sedan, Wagon;8078000;2;2;211
+2020;Saturn;S-Series;Coupe, Sedan, Wagon;8085000;1;3;165
+2025;Saturn;S-Series;Coupe, Sedan, Wagon;8092000;4;3;197
+2004;Saturn;VUE;SUV;8099000;4;7;161
+2005;Saturn;VUE;SUV;8106000;3;1;291
+2006;Saturn;VUE;SUV;8113000;3;9;125
+2007;Saturn;VUE;SUV;8120000;3;1;91
+2009;Saturn;VUE;SUV;8127000;1;5;174
+2008;smart;fortwo;Hatchback, Convertible;8134000;3;9;147
+2012;smart;fortwo;Hatchback, Convertible;8141000;2;5;120
+2016;smart;fortwo;Hatchback;8148000;2;4;224
+2016;smart;fortwo;Hatchback;8155000;4;3;158
+2014;smart;fortwo electric drive;Hatchback, Convertible;8162000;1;7;274
+2018;smart;fortwo electric drive;Hatchback;8169000;2;8;285
+2017;smart;fortwo electric drive cabrio;Convertible;8176000;4;6;229
+2019;Subaru;Ascent;SUV;8183000;1;9;149
+2007;Subaru;B9 Tribeca;SUV;8190000;3;4;142
+2003;Subaru;Baja;Pickup;8197000;1;4;249
+2013;Subaru;BRZ;Coupe;8204000;4;8;142
+2015;Subaru;BRZ;Coupe;8211000;1;6;162
+2015;Subaru;BRZ;Coupe;8218000;3;8;163
+2016;Subaru;BRZ;Coupe;8225000;4;4;177
+2016;Subaru;BRZ;Coupe;8232000;3;7;114
+2018;Subaru;BRZ;Coupe;8239000;4;3;102
+2020;Subaru;BRZ;Coupe;8246000;2;3;97
+2017;Subaru;Crosstrek;SUV;8253000;4;5;186
+2018;Subaru;Crosstrek;SUV;8260000;1;7;235
+2018;Subaru;Crosstrek;SUV;8267000;4;8;299
+2019;Subaru;Crosstrek;SUV;8274000;2;8;291
+2020;Subaru;Crosstrek;SUV;8281000;3;2;307
+2002;Subaru;Forester;SUV;8288000;4;9;222
+2004;Subaru;Forester;SUV;8295000;1;7;201
+2006;Subaru;Forester;SUV;8302000;4;4;245
+2007;Subaru;Forester;SUV;8309000;3;6;145
+2007;Subaru;Forester;SUV;8316000;1;4;237
+2008;Subaru;Forester;SUV;8323000;1;7;122
+2009;Subaru;Forester;SUV;8330000;2;1;165
+2014;Subaru;Forester;SUV;8337000;4;3;300
+2015;Subaru;Forester;SUV;8344000;3;9;120
+2016;Subaru;Forester;SUV;8351000;4;3;273
+2017;Subaru;Forester;SUV;8358000;4;8;211
+2017;Subaru;Forester;SUV;8365000;2;6;317
+2019;Subaru;Forester;SUV;8372000;4;1;280
+2019;Subaru;Forester;SUV;8379000;1;8;150
+2020;Subaru;Forester;SUV;8386000;2;4;123
+2020;Subaru;Forester;SUV;8393000;1;2;318
+2025;Subaru;Forester;SUV;8400000;2;3;199
+2003;Subaru;Impreza;Wagon, Sedan;8407000;3;7;230
+2008;Subaru;Impreza;Sedan, Wagon;8414000;4;9;145
+2009;Subaru;Impreza;Sedan, Wagon;8421000;3;3;176
+2012;Subaru;Impreza;Sedan, Wagon;8428000;3;5;246
+2013;Subaru;Impreza;Sedan, Wagon;8435000;2;1;221
+2015;Subaru;Impreza;Sedan, Wagon;8442000;4;1;241
+2018;Subaru;Impreza;Wagon, Sedan;8449000;3;7;171
+2023;Subaru;Impreza;Sedan, Wagon, Coupe;8456000;1;9;113
+2018;Subaru;Justy;Hatchback;8463000;3;9;164
+2018;Subaru;Justy;Hatchback;8470000;2;5;120
+2019;Subaru;Justy;Hatchback;8477000;1;6;154
+2005;Subaru;Legacy;Sedan, Wagon;8484000;3;5;260
+2005;Subaru;Legacy;Sedan, Wagon;8491000;3;2;306
+2008;Subaru;Legacy;Sedan;8498000;4;5;288
+2009;Subaru;Legacy;Sedan;8505000;4;4;260
+2010;Subaru;Legacy;Sedan;8512000;2;7;148
+2010;Subaru;Legacy;Sedan;8519000;3;3;117
+2012;Subaru;Legacy;Sedan;8526000;4;6;247
+2017;Subaru;Legacy;Sedan, Wagon;8533000;2;2;280
+2017;Subaru;Legacy;Sedan, Wagon;8540000;1;7;219
+2020;Subaru;Legacy;Sedan, Wagon;8547000;4;9;246
+2020;Subaru;Legacy;Sedan;8554000;1;2;110
+2021;Subaru;Legacy;Sedan, Wagon;8561000;3;4;262
+2025;Subaru;Legacy;Wagon, Sedan;8568000;2;7;270
+2018;Subaru;Loyale;Sedan, Wagon;8575000;4;7;268
+2019;Subaru;Loyale;Wagon;8582000;2;8;198
+2002;Subaru;Outback;Wagon, Sedan;8589000;1;3;225
+2004;Subaru;Outback;Sedan, Wagon;8596000;3;5;137
+2004;Subaru;Outback;Sedan, Wagon;8603000;3;9;146
+2007;Subaru;Outback;Wagon, Sedan;8610000;2;2;125
+2008;Subaru;Outback;Wagon;8617000;1;5;172
+2014;Subaru;Outback;Wagon;8624000;1;2;103
+2014;Subaru;Outback;Wagon;8631000;4;4;98
+2018;Subaru;SVX;Coupe;8638000;4;9;147
+2008;Subaru;Tribeca;SUV;8645000;3;7;243
+2009;Subaru;Tribeca;SUV;8652000;3;5;194
+2010;Subaru;Tribeca;SUV;8659000;2;6;143
+2011;Subaru;Tribeca;SUV;8666000;1;2;203
+2011;Subaru;Tribeca;SUV;8673000;1;9;224
+2014;Subaru;Tribeca;SUV;8680000;4;6;160
+2016;Subaru;WRX;Sedan;8687000;4;5;300
+2017;Subaru;WRX;Sedan;8694000;4;5;145
+2018;Subaru;WRX;Sedan;8701000;3;8;118
+2020;Subaru;WRX;Sedan;8708000;2;8;223
+2015;Subaru;XV Crosstrek;SUV;8715000;3;4;181
+2002;Suzuki;Aerio;Wagon, Sedan;8722000;1;6;223
+2005;Suzuki;Aerio;Sedan, Wagon;8729000;3;3;234
+2009;Suzuki;Equator Crew Cab;Pickup;8736000;1;4;131
+2012;Suzuki;Equator Crew Cab;Pickup;8743000;1;4;191
+2011;Suzuki;Equator Extended Cab;Pickup;8750000;4;1;195
+2002;Suzuki;Esteem;Sedan, Wagon;8757000;2;6;117
+2021;Suzuki;Esteem;Sedan;8764000;2;7;156
+2021;Suzuki;Esteem;Sedan;8771000;1;1;293
+2022;Suzuki;Esteem;Sedan;8778000;3;6;247
+2022;Suzuki;Esteem;Sedan;8785000;1;6;174
+2008;Suzuki;Forenza;Sedan, Wagon;8792000;1;6;190
+2008;Suzuki;Forenza;Sedan, Wagon;8799000;2;2;214
+2001;Suzuki;Grand Vitara;SUV;8806000;3;4;102
+2001;Suzuki;Grand Vitara;SUV;8813000;2;9;249
+2004;Suzuki;Grand Vitara;SUV;8820000;4;4;113
+2013;Suzuki;Grand Vitara;SUV;8827000;4;1;133
+2024;Suzuki;Grand Vitara;SUV;8834000;1;9;145
+2025;Suzuki;Grand Vitara;SUV;8841000;1;3;119
+2008;Suzuki;Reno;Hatchback;8848000;1;5;95
+2008;Suzuki;Reno;Hatchback;8855000;4;9;165
+2020;Suzuki;Samurai;SUV;8862000;2;1;291
+2022;Suzuki;Sidekick;SUV;8869000;2;6;173
+2001;Suzuki;Swift;Hatchback;8876000;2;1;164
+2001;Suzuki;Swift;Hatchback;8883000;2;8;275
+2023;Suzuki;Swift;Hatchback;8890000;2;4;227
+2008;Suzuki;SX4;Sedan, Hatchback;8897000;3;9;238
+2009;Suzuki;SX4;Sedan, Hatchback;8904000;1;8;145
+2009;Suzuki;SX4;Sedan, Hatchback;8911000;3;4;316
+2009;Suzuki;SX4;Sedan, Hatchback;8918000;2;7;179
+2011;Suzuki;SX4;Sedan, Hatchback;8925000;3;9;250
+2011;Suzuki;SX4;Sedan, Hatchback;8932000;4;6;122
+2002;Suzuki;Vitara;SUV;8939000;1;5;264
+2002;Suzuki;Vitara;SUV;8946000;3;6;117
+2024;Suzuki;Vitara;SUV;8953000;4;9;185
+2025;Suzuki;Vitara;SUV;8960000;2;8;194
+2021;Suzuki;X-90;SUV;8967000;4;9;144
+2022;Suzuki;X-90;SUV;8974000;2;9;133
+2022;Suzuki;X-90;SUV;8981000;1;1;166
+2007;Suzuki;XL7;SUV;8988000;1;5;308
+2001;Suzuki;XL-7;SUV;8995000;3;8;158
+2002;Suzuki;XL-7;SUV;9002000;4;7;290
+2002;Suzuki;XL-7;SUV;9009000;2;4;235
+2003;Suzuki;XL-7;SUV;9016000;3;2;169
+2005;Suzuki;XL-7;SUV;9023000;4;9;275
+2005;Suzuki;XL-7;SUV;9030000;1;7;183
+2014;Tesla;Model S;Sedan;9037000;4;9;123
+2016;Tesla;Model S;Sedan;9044000;3;4;296
+2017;Tesla;Model S;Sedan;9051000;2;2;264
+2016;Tesla;Model X;SUV;9058000;4;9;189
+2018;Toyota;86;Coupe;9065000;4;1;220
+2019;Toyota;86;Coupe;9072000;1;8;165
+2003;Toyota;4Runner;SUV;9079000;3;8;148
+2003;Toyota;4Runner;SUV;9086000;3;3;240
+2009;Toyota;4Runner;SUV;9093000;2;4;172
+2010;Toyota;4Runner;SUV;9100000;4;4;161
+2011;Toyota;4Runner;SUV;9107000;2;8;290
+2013;Toyota;4Runner;SUV;9114000;1;8;138
+2013;Toyota;4Runner;SUV;9121000;2;3;170
+2018;Toyota;4Runner;SUV;9128000;2;9;189
+2018;Toyota;4Runner;SUV;9135000;4;7;250
+2019;Toyota;4Runner;SUV;9142000;1;8;296
+2019;Toyota;4Runner;SUV;9149000;2;3;208
+2019;Toyota;4Runner;SUV;9156000;4;7;207
+2020;Toyota;4Runner;SUV;9163000;4;8;148
+2023;Toyota;4Runner;SUV;9170000;4;5;95
+2024;Toyota;4Runner;SUV;9177000;1;8;281
+2001;Toyota;Avalon;Sedan;9184000;1;2;318
+2004;Toyota;Avalon;Sedan;9191000;1;2;265
+2004;Toyota;Avalon;Sedan;9198000;3;8;140
+2007;Toyota;Avalon;Sedan;9205000;1;6;110
+2009;Toyota;Avalon;Sedan;9212000;1;8;162
+2009;Toyota;Avalon;Sedan;9219000;1;9;260
+2009;Toyota;Avalon;Sedan;9226000;2;7;110
+2012;Toyota;Avalon;Sedan;9233000;1;2;117
+2014;Toyota;Avalon;Sedan;9240000;1;6;250
+2015;Toyota;Avalon;Sedan;9247000;1;2;157
+2017;Toyota;Avalon;Sedan;9254000;2;9;268
+2018;Toyota;Avalon;Sedan;9261000;3;5;158
+2021;Toyota;Avalon;Sedan;9268000;1;1;115
+2021;Toyota;Avalon;Sedan;9275000;4;9;170
+2021;Toyota;Avalon;Sedan;9282000;3;2;143
+2023;Toyota;Avalon;Sedan;9289000;4;6;216
+2024;Toyota;Avalon;Sedan;9296000;1;1;105
+2017;Toyota;Avalon Hybrid;Sedan;9303000;4;8;122
+2017;Toyota;Avalon Hybrid;Sedan;9310000;2;8;92
+2019;Toyota;Avalon Hybrid;Sedan;9317000;4;6;94
+2020;Toyota;Avalon Hybrid;Sedan;9324000;4;7;182
+2002;Toyota;Camry;Sedan;9331000;1;7;221
+2008;Toyota;Camry;Sedan;9338000;1;7;170
+2009;Toyota;Camry;Sedan;9345000;1;3;161
+2013;Toyota;Camry;Sedan;9352000;1;9;133
+2017;Toyota;Camry;Sedan;9359000;1;1;232
+2017;Toyota;Camry;Sedan, Wagon;9366000;1;8;255
+2018;Toyota;Camry;Sedan;9373000;2;3;247
+2019;Toyota;Camry;Coupe, Wagon, Sedan;9380000;4;4;274
+2019;Toyota;Camry;Coupe, Wagon, Sedan;9387000;1;1;264
+2021;Toyota;Camry;Sedan, Coupe, Wagon;9394000;3;7;254
+2022;Toyota;Camry;Sedan;9401000;1;5;180
+2024;Toyota;Camry;Sedan;9408000;1;2;273
+2025;Toyota;Camry;Sedan;9415000;1;6;97
+2001;Toyota;Celica;Hatchback;9422000;3;1;147
+2002;Toyota;Celica;Hatchback;9429000;3;3;193
+2002;Toyota;Celica;Hatchback;9436000;2;1;215
+2003;Toyota;Celica;Hatchback;9443000;1;8;271
+2004;Toyota;Celica;Hatchback;9450000;4;3;282
+2004;Toyota;Celica;Hatchback;9457000;1;1;262
+2004;Toyota;Celica;Hatchback;9464000;1;1;237
+2005;Toyota;Celica;Hatchback;9471000;1;9;134
+2005;Toyota;Celica;Hatchback;9478000;1;2;110
+2020;Toyota;Celica;Hatchback, Convertible, Coupe;9485000;1;3;249
+2021;Toyota;Celica;Hatchback, Convertible, Coupe;9492000;4;2;200
+2022;Toyota;Celica;Hatchback, Coupe, Convertible;9499000;4;1;258
+2025;Toyota;Celica;Hatchback;9506000;1;6;316
+2025;Toyota;Celica;Hatchback;9513000;3;9;253
+2020;Toyota;C-HR;SUV;9520000;4;4;183
+2007;Toyota;Corolla;Sedan;9527000;4;3;176
+2008;Toyota;Corolla;Sedan;9534000;4;9;215
+2009;Toyota;Corolla;Sedan;9541000;3;5;171
+2010;Toyota;Corolla;Sedan;9548000;1;1;143
+2011;Toyota;Corolla;Sedan;9555000;3;2;216
+2011;Toyota;Corolla;Sedan;9562000;2;8;167
+2014;Toyota;Corolla;Sedan;9569000;4;5;235
+2015;Toyota;Corolla;Sedan;9576000;1;4;297
+2016;Toyota;Corolla;Sedan;9583000;1;7;191
+2017;Toyota;Corolla;Sedan, Wagon;9590000;4;9;264
+2018;Toyota;Corolla;Sedan;9597000;3;6;143
+2019;Toyota;Corolla;Sedan, Wagon;9604000;1;4;160
+2020;Toyota;Corolla;Sedan, Wagon;9611000;3;1;306
+2020;Toyota;Corolla;Sedan;9618000;2;3;111
+2021;Toyota;Corolla;Sedan, Wagon;9625000;1;4;275
+2024;Toyota;Corolla;Sedan;9632000;3;5;92
+2025;Toyota;Corolla;Sedan;9639000;1;4;232
+2020;Toyota;Corolla Hatchback;Hatchback;9646000;3;4;272
+2020;Toyota;Corolla Hybrid;Sedan;9653000;4;4;284
+2017;Toyota;Corolla iM;Hatchback;9660000;1;6;143
+2017;Toyota;Corolla iM;Hatchback;9667000;2;5;148
+2018;Toyota;Corolla iM;Hatchback;9674000;1;2;158
+2017;Toyota;Cressida;Sedan;9681000;4;9;249
+2007;Toyota;FJ Cruiser;SUV;9688000;3;9;102
+2010;Toyota;FJ Cruiser;SUV;9695000;3;4;119
+2010;Toyota;FJ Cruiser;SUV;9702000;3;5;230
+2011;Toyota;FJ Cruiser;SUV;9709000;3;1;249
+2012;Toyota;FJ Cruiser;SUV;9716000;2;9;288
+2020;Toyota;GR Supra;Coupe;9723000;2;7;134
+2020;Toyota;GR Supra;Coupe;9730000;2;6;154
+2001;Toyota;Highlander;SUV;9737000;2;7;231
+2005;Toyota;Highlander;SUV;9744000;4;9;223
+2008;Toyota;Highlander;SUV;9751000;1;1;142
+2008;Toyota;Highlander;SUV;9758000;2;4;105
+2010;Toyota;Highlander;SUV;9765000;2;5;227
+2015;Toyota;Highlander;SUV;9772000;3;5;294
+2016;Toyota;Highlander;SUV;9779000;1;9;141
+2016;Toyota;Highlander;SUV;9786000;2;9;137
+2020;Toyota;Highlander;SUV;9793000;2;4;212
+2020;Toyota;Highlander;SUV;9800000;2;6;241
+2019;Toyota;Highlander Hybrid;SUV;9807000;4;8;312
+2020;Toyota;Highlander Hybrid;SUV;9814000;1;9;284
+2001;Toyota;Land Cruiser;SUV;9821000;2;3;145
+2002;Toyota;Land Cruiser;SUV;9828000;3;8;256
+2005;Toyota;Land Cruiser;SUV;9835000;2;2;178
+2008;Toyota;Land Cruiser;SUV;9842000;4;1;301
+2011;Toyota;Land Cruiser;SUV;9849000;1;3;285
+2016;Toyota;Land Cruiser;SUV;9856000;1;5;200
+2017;Toyota;Land Cruiser;SUV;9863000;4;2;239
+2018;Toyota;Land Cruiser;SUV;9870000;2;6;96
+2019;Toyota;Land Cruiser;SUV;9877000;2;6;215
+2020;Toyota;Land Cruiser;SUV;9884000;1;3;111
+2020;Toyota;Land Cruiser;SUV;9891000;3;3;298
+2020;Toyota;Land Cruiser;SUV;9898000;4;3;177
+2022;Toyota;Land Cruiser;SUV;9905000;3;4;159
+2024;Toyota;Land Cruiser;SUV;9912000;4;6;123
+2025;Toyota;Land Cruiser;SUV;9919000;3;5;194
+2009;Toyota;Matrix;Wagon;9926000;1;6;298
+2009;Toyota;Matrix;Wagon;9933000;3;3;278
+2009;Toyota;Matrix;Wagon;9940000;1;4;290
+2009;Toyota;Matrix;Wagon;9947000;1;3;198
+2010;Toyota;Matrix;Wagon;9954000;2;7;190
+2012;Toyota;Matrix;Wagon;9961000;1;4;264
+2018;Toyota;Mirai;Sedan;9968000;1;9;144
+2019;Toyota;Mirai;Sedan;9975000;1;8;159
+2019;Toyota;Mirai;Sedan;9982000;2;9;208
+2002;Toyota;MR2;Convertible;9989000;3;9;200
+2017;Toyota;MR2;Coupe;9996000;2;5;203
+2018;Toyota;MR2;Coupe;10003000;1;9;310
+2019;Toyota;Previa;Van/Minivan;10010000;3;6;182
+2001;Toyota;Prius;Sedan;10017000;3;6;263
+2004;Toyota;Prius;Sedan;10024000;1;6;104
+2005;Toyota;Prius;Hatchback;10031000;2;5;125
+2008;Toyota;Prius;Hatchback;10038000;3;7;228
+2010;Toyota;Prius;Hatchback;10045000;3;1;165
+2014;Toyota;Prius;Hatchback;10052000;4;3;289
+2014;Toyota;Prius;Hatchback;10059000;2;5;278
+2017;Toyota;Prius;Hatchback;10066000;2;6;254
+2017;Toyota;Prius;Hatchback;10073000;3;1;228
+2018;Toyota;Prius;Hatchback;10080000;1;6;284
+2018;Toyota;Prius;Hatchback;10087000;4;8;174
+2019;Toyota;Prius;Hatchback;10094000;3;2;107
+2019;Toyota;Prius;Hatchback;10101000;1;4;183
+2019;Toyota;Prius;Hatchback;10108000;1;5;100
+2018;Toyota;Prius c;Hatchback;10115000;1;8;244
+2019;Toyota;Prius c;Hatchback;10122000;4;3;242
+2019;Toyota;Prius c;Hatchback;10129000;1;5;147
+2019;Toyota;Prius c;Hatchback;10136000;4;7;176
+2013;Toyota;Prius Plug-in Hybrid;Hatchback;10143000;2;7;144
+2017;Toyota;Prius Prime;Hatchback;10150000;4;4;317
+2017;Toyota;Prius Prime;Hatchback;10157000;4;6;229
+2017;Toyota;Prius Prime;Hatchback;10164000;4;6;253
+2020;Toyota;Prius Prime;Hatchback;10171000;2;1;231
+2012;Toyota;Prius v;Wagon;10178000;3;4;311
+2012;Toyota;Prius v;Wagon;10185000;3;4;296
+2014;Toyota;Prius v;Wagon;10192000;1;3;209
+2016;Toyota;Prius v;Wagon;10199000;4;7;255
+2017;Toyota;Prius v;Wagon;10206000;1;5;198
+2004;Toyota;RAV4;SUV;10213000;3;7;241
+2004;Toyota;RAV4;SUV;10220000;4;2;169
+2007;Toyota;RAV4;SUV;10227000;1;3;214
+2007;Toyota;RAV4;SUV;10234000;3;8;253
+2010;Toyota;RAV4;SUV;10241000;4;1;130
+2014;Toyota;RAV4;SUV;10248000;3;3;145
+2016;Toyota;RAV4;SUV;10255000;1;8;278
+2018;Toyota;RAV4;SUV;10262000;1;4;226
+2018;Toyota;RAV4;SUV;10269000;4;8;146
+2020;Toyota;RAV4;SUV;10276000;3;5;90
+2020;Toyota;RAV4;SUV;10283000;4;5;128
+2022;Toyota;RAV4;SUV;10290000;2;1;309
+2025;Toyota;RAV4;SUV;10297000;2;6;176
+2017;Toyota;RAV4 Hybrid;SUV;10304000;4;9;286
+2017;Toyota;RAV4 Hybrid;SUV;10311000;1;8;159
+2017;Toyota;RAV4 Hybrid;SUV;10318000;4;4;289
+2019;Toyota;RAV4 Hybrid;SUV;10325000;3;2;261
+2020;Toyota;RAV4 Hybrid;SUV;10332000;3;6;90
+2020;Toyota;RAV4 Hybrid;SUV;10339000;2;2;288
+2007;Toyota;Sequoia;SUV;10346000;2;7;243
+2007;Toyota;Sequoia;SUV;10353000;2;4;211
+2007;Toyota;Sequoia;SUV;10360000;1;9;318
+2010;Toyota;Sequoia;SUV;10367000;4;2;234
+2010;Toyota;Sequoia;SUV;10374000;4;5;319
+2011;Toyota;Sequoia;SUV;10381000;2;3;272
+2012;Toyota;Sequoia;SUV;10388000;2;5;208
+2012;Toyota;Sequoia;SUV;10395000;2;5;297
+2014;Toyota;Sequoia;SUV;10402000;2;7;142
+2017;Toyota;Sequoia;SUV;10409000;4;4;199
+2018;Toyota;Sequoia;SUV;10416000;4;9;220
+2019;Toyota;Sequoia;SUV;10423000;1;6;292
+2001;Toyota;Sienna;Van/Minivan;10430000;2;6;116
+2001;Toyota;Sienna;Van/Minivan;10437000;1;6;157
+2002;Toyota;Sienna;Van/Minivan;10444000;3;6;195
+2003;Toyota;Sienna;Van/Minivan;10451000;4;4;95
+2004;Toyota;Sienna;Van/Minivan;10458000;3;4;272
+2005;Toyota;Sienna;Van/Minivan;10465000;4;1;209
+2005;Toyota;Sienna;Van/Minivan;10472000;3;2;141
+2008;Toyota;Sienna;Van/Minivan;10479000;3;8;284
+2012;Toyota;Sienna;Van/Minivan;10486000;3;7;192
+2012;Toyota;Sienna;Van/Minivan;10493000;3;9;293
+2012;Toyota;Sienna;Van/Minivan;10500000;2;1;204
+2015;Toyota;Sienna;Van/Minivan;10507000;4;5;94
+2016;Toyota;Sienna;Van/Minivan;10514000;2;5;112
+2016;Toyota;Sienna;Van/Minivan;10521000;3;7;234
+2017;Toyota;Sienna;Van/Minivan;10528000;3;7;261
+2017;Toyota;Sienna;Van/Minivan;10535000;2;7;289
+2018;Toyota;Sienna;Van/Minivan;10542000;3;1;238
+2018;Toyota;Sienna;Van/Minivan;10549000;4;2;290
+2020;Toyota;Sienna;Van/Minivan;10556000;4;3;205
+2020;Toyota;Sienna;Van/Minivan;10563000;2;3;246
+2020;Toyota;Sienna;Van/Minivan;10570000;3;8;240
+2002;Toyota;Solara;Coupe, Convertible;10577000;1;8;274
+2003;Toyota;Solara;Coupe, Convertible;10584000;2;3;193
+2003;Toyota;Solara;Coupe, Convertible;10591000;1;9;146
+2006;Toyota;Solara;Coupe, Convertible;10598000;3;2;201
+2008;Toyota;Solara;Coupe, Convertible;10605000;2;5;301
+2008;Toyota;Solara;Coupe, Convertible;10612000;2;7;130
+2008;Toyota;Solara;Coupe, Convertible;10619000;1;2;142
+2024;Toyota;Solara;Coupe;10626000;1;8;246
+2024;Toyota;Solara;Coupe;10633000;4;2;266
+2024;Toyota;Solara;Coupe;10640000;2;4;277
+2025;Toyota;Solara;Coupe, Convertible;10647000;2;5;97
+2017;Toyota;Supra;Hatchback;10654000;2;5;134
+2018;Toyota;T100 Regular Cab;Pickup;10661000;2;9;259
+2019;Toyota;T100 Regular Cab;Pickup;10668000;1;1;310
+2022;Toyota;T100 Regular Cab;Pickup;10675000;1;3;177
+2020;Toyota;T100 Xtracab;Pickup;10682000;1;5;254
+2021;Toyota;T100 Xtracab;Pickup;10689000;4;3;285
+2007;Toyota;Tacoma Access Cab;Pickup;10696000;2;9;218
+2007;Toyota;Tacoma Access Cab;Pickup;10703000;3;6;248
+2008;Toyota;Tacoma Access Cab;Pickup;10710000;3;2;144
+2009;Toyota;Tacoma Access Cab;Pickup;10717000;2;6;206
+2012;Toyota;Tacoma Access Cab;Pickup;10724000;3;5;176
+2013;Toyota;Tacoma Access Cab;Pickup;10731000;2;5;279
+2014;Toyota;Tacoma Access Cab;Pickup;10738000;1;7;265
+2014;Toyota;Tacoma Access Cab;Pickup;10745000;4;3;108
+2017;Toyota;Tacoma Access Cab;Pickup;10752000;1;6;116
+2017;Toyota;Tacoma Access Cab;Pickup;10759000;3;3;245
+2019;Toyota;Tacoma Access Cab;Pickup;10766000;4;4;271
+2002;Toyota;Tacoma Double Cab;Pickup;10773000;4;5;123
+2003;Toyota;Tacoma Double Cab;Pickup;10780000;4;9;226
+2004;Toyota;Tacoma Double Cab;Pickup;10787000;4;5;286
+2005;Toyota;Tacoma Double Cab;Pickup;10794000;1;8;196
+2005;Toyota;Tacoma Double Cab;Pickup;10801000;3;7;239
+2008;Toyota;Tacoma Double Cab;Pickup;10808000;4;9;102
+2009;Toyota;Tacoma Double Cab;Pickup;10815000;1;4;278
+2012;Toyota;Tacoma Double Cab;Pickup;10822000;1;7;185
+2018;Toyota;Tacoma Double Cab;Pickup;10829000;3;6;169
+2018;Toyota;Tacoma Double Cab;Pickup;10836000;2;2;277
+2002;Toyota;Tacoma Regular Cab;Pickup;10843000;3;7;289
+2004;Toyota;Tacoma Regular Cab;Pickup;10850000;2;1;246
+2004;Toyota;Tacoma Regular Cab;Pickup;10857000;4;1;204
+2007;Toyota;Tacoma Regular Cab;Pickup;10864000;1;6;279
+2008;Toyota;Tacoma Regular Cab;Pickup;10871000;1;2;300
+2021;Toyota;Tacoma Regular Cab;Pickup;10878000;1;2;275
+2023;Toyota;Tacoma Regular Cab;Pickup;10885000;3;2;167
+2023;Toyota;Tacoma Regular Cab;Pickup;10892000;2;9;106
+2025;Toyota;Tacoma Regular Cab;Pickup;10899000;2;9;260
+2025;Toyota;Tacoma Regular Cab;Pickup;10906000;4;7;160
+2001;Toyota;Tacoma Xtracab;Pickup;10913000;2;7;142
+2001;Toyota;Tacoma Xtracab;Pickup;10920000;1;6;306
+2002;Toyota;Tacoma Xtracab;Pickup;10927000;4;1;104
+2002;Toyota;Tacoma Xtracab;Pickup;10934000;2;1;147
+2002;Toyota;Tacoma Xtracab;Pickup;10941000;1;5;271
+2004;Toyota;Tacoma Xtracab;Pickup;10948000;4;5;97
+2025;Toyota;Tacoma Xtracab;Pickup;10955000;2;8;143
+2025;Toyota;Tacoma Xtracab;Pickup;10962000;2;3;291
+2017;Toyota;Tercel;Sedan;10969000;4;6;200
+2018;Toyota;Tercel;Coupe, Sedan;10976000;3;7;176
+2001;Toyota;Tundra Access Cab;Pickup;10983000;3;8;105
+2004;Toyota;Tundra Access Cab;Pickup;10990000;1;6;94
+2005;Toyota;Tundra Access Cab;Pickup;10997000;1;5;214
+2005;Toyota;Tundra Access Cab;Pickup;11004000;3;7;108
+2007;Toyota;Tundra CrewMax;Pickup;11011000;4;1;296
+2008;Toyota;Tundra CrewMax;Pickup;11018000;3;2;260
+2009;Toyota;Tundra CrewMax;Pickup;11025000;3;6;193
+2009;Toyota;Tundra CrewMax;Pickup;11032000;4;2;210
+2012;Toyota;Tundra CrewMax;Pickup;11039000;1;6;209
+2014;Toyota;Tundra CrewMax;Pickup;11046000;2;9;312
+2017;Toyota;Tundra CrewMax;Pickup;11053000;1;2;106
+2018;Toyota;Tundra CrewMax;Pickup;11060000;3;7;301
+2019;Toyota;Tundra CrewMax;Pickup;11067000;2;1;281
+2005;Toyota;Tundra Double Cab;Pickup;11074000;4;1;177
+2005;Toyota;Tundra Double Cab;Pickup;11081000;2;3;238
+2008;Toyota;Tundra Double Cab;Pickup;11088000;2;2;185
+2010;Toyota;Tundra Double Cab;Pickup;11095000;3;4;114
+2013;Toyota;Tundra Double Cab;Pickup;11102000;1;2;251
+2013;Toyota;Tundra Double Cab;Pickup;11109000;4;8;274
+2017;Toyota;Tundra Double Cab;Pickup;11116000;4;8;103
+2004;Toyota;Tundra Regular Cab;Pickup;11123000;2;8;225
+2005;Toyota;Tundra Regular Cab;Pickup;11130000;2;4;165
+2011;Toyota;Tundra Regular Cab;Pickup;11137000;4;8;273
+2012;Toyota;Tundra Regular Cab;Pickup;11144000;2;3;98
+2012;Toyota;Tundra Regular Cab;Pickup;11151000;4;7;195
+2013;Toyota;Tundra Regular Cab;Pickup;11158000;1;7;200
+2015;Toyota;Tundra Regular Cab;Pickup;11165000;4;1;258
+2016;Toyota;Tundra Regular Cab;Pickup;11172000;2;6;165
+2009;Toyota;Venza;Wagon;11179000;3;3;143
+2009;Toyota;Venza;Wagon;11186000;2;1;122
+2011;Toyota;Venza;Wagon;11193000;4;9;283
+2011;Toyota;Venza;Wagon;11200000;2;1;184
+2007;Toyota;Yaris;Hatchback, Sedan;11207000;4;2;178
+2010;Toyota;Yaris;Sedan, Hatchback;11214000;3;3;227
+2012;Toyota;Yaris;Hatchback, Sedan;11221000;2;2;251
+2012;Toyota;Yaris;Hatchback, Sedan;11228000;4;1;197
+2014;Toyota;Yaris;Hatchback;11235000;4;9;112
+2014;Toyota;Yaris;Hatchback;11242000;1;9;253
+2018;Toyota;Yaris;Hatchback;11249000;2;8;200
+2020;Toyota;Yaris;Sedan;11256000;4;3;239
+2020;Toyota;Yaris;Sedan;11263000;4;7;258
+2018;Toyota;Yaris iA;Sedan;11270000;4;5;194
+2018;Toyota;Yaris iA;Sedan;11277000;3;4;148
+2019;Volkswagen;Arteon;Sedan;11284000;4;9;178
+2018;Volkswagen;Atlas;SUV;11291000;4;3;194
+2019;Volkswagen;Atlas;SUV;11298000;2;6;134
+2016;Volkswagen;Beetle;Hatchback, Convertible;11305000;2;1;214
+2016;Volkswagen;Beetle;Hatchback, Convertible;11312000;1;2;314
+2017;Volkswagen;Beetle;Hatchback, Convertible;11319000;2;9;116
+2017;Volkswagen;Beetle;Hatchback, Convertible;11326000;4;3;249
+2021;Volkswagen;Cabrio;Convertible;11333000;4;3;150
+2021;Volkswagen;Cabrio;Convertible;11340000;3;5;103
+2025;Volkswagen;Cabrio;Convertible;11347000;1;6;286
+2025;Volkswagen;Cabrio;Convertible;11354000;1;5;99
+2024;Volkswagen;Cabrio (New);Convertible;11361000;1;3;220
+2015;Volkswagen;CC;Sedan;11368000;2;1;118
+2016;Volkswagen;CC;Sedan;11375000;3;7;212
+2016;Volkswagen;CC;Sedan;11382000;2;2;257
+2017;Volkswagen;Corrado;Coupe;11389000;1;1;147
+2018;Volkswagen;Corrado;Hatchback;11396000;4;7;110
+2018;Volkswagen;e-Golf;Hatchback;11403000;2;1;184
+2018;Volkswagen;e-Golf;Hatchback;11410000;3;2;215
+2009;Volkswagen;Eos;Convertible;11417000;2;6;212
+2009;Volkswagen;Eos;Convertible;11424000;2;1;171
+2014;Volkswagen;Eos;Convertible;11431000;4;8;113
+2014;Volkswagen;Eos;Convertible;11438000;1;5;100
+2015;Volkswagen;Eos;Convertible;11445000;3;5;139
+2002;Volkswagen;Eurovan;Van/Minivan;11452000;3;5;182
+2018;Volkswagen;Eurovan;Van/Minivan;11459000;4;6;92
+2006;Volkswagen;Golf;Hatchback;11466000;3;3;91
+2011;Volkswagen;Golf;Hatchback;11473000;1;5;110
+2011;Volkswagen;Golf;Hatchback;11480000;1;7;131
+2011;Volkswagen;Golf;Hatchback;11487000;4;7;245
+2014;Volkswagen;Golf;Hatchback;11494000;1;2;128
+2014;Volkswagen;Golf;Hatchback;11501000;4;1;236
+2015;Volkswagen;Golf;Hatchback;11508000;3;8;215
+2016;Volkswagen;Golf;Hatchback;11515000;1;7;235
+2017;Volkswagen;Golf;Hatchback;11522000;2;7;296
+2019;Volkswagen;Golf;Hatchback;11529000;1;7;110
+2025;Volkswagen;Golf;Hatchback;11536000;1;4;312
+2017;Volkswagen;Golf Alltrack;Wagon;11543000;2;9;220
+2017;Volkswagen;Golf GTI;Hatchback;11550000;4;8;317
+2017;Volkswagen;Golf GTI;Hatchback;11557000;4;8;312
+2017;Volkswagen;Golf GTI;Hatchback;11564000;4;1;121
+2018;Volkswagen;Golf GTI;Hatchback;11571000;3;5;174
+2018;Volkswagen;Golf GTI;Hatchback;11578000;4;8;144
+2018;Volkswagen;Golf GTI;Hatchback;11585000;2;6;250
+2019;Volkswagen;Golf GTI;Hatchback;11592000;3;4;147
+2018;Volkswagen;Golf III;Hatchback;11599000;2;6;191
+2018;Volkswagen;Golf III;Hatchback;11606000;1;2;152
+2015;Volkswagen;Golf R;Hatchback;11613000;1;3;166
+2016;Volkswagen;Golf R;Hatchback;11620000;4;3;97
+2017;Volkswagen;Golf R;Hatchback;11627000;4;8;231
+2016;Volkswagen;Golf SportWagen;Wagon;11634000;1;5;192
+2017;Volkswagen;Golf SportWagen;Wagon;11641000;3;2;157
+2017;Volkswagen;Golf SportWagen;Wagon;11648000;1;6;231
+2017;Volkswagen;Golf SportWagen;Wagon;11655000;4;4;263
+2017;Volkswagen;Golf SportWagen;Wagon;11662000;1;1;99
+2004;Volkswagen;GTI;Hatchback;11669000;1;5;170
+2005;Volkswagen;GTI;Hatchback;11676000;2;3;218
+2010;Volkswagen;GTI;Hatchback;11683000;3;7;215
+2013;Volkswagen;GTI;Hatchback;11690000;2;8;288
+2013;Volkswagen;GTI;Hatchback;11697000;1;3;123
+2014;Volkswagen;GTI;Hatchback;11704000;4;5;127
+2020;Volkswagen;GTI;Hatchback;11711000;3;4;141
+2020;Volkswagen;GTI;Hatchback;11718000;2;7;311
+2025;Volkswagen;GTI;Hatchback;11725000;1;1;103
+2024;Volkswagen;GTI (New);Hatchback;11732000;3;9;121
+2024;Volkswagen;GTI (New);Hatchback;11739000;3;2;200
+2024;Volkswagen;GTI (New);Hatchback;11746000;4;8;273
+2001;Volkswagen;Jetta;Sedan, Wagon;11753000;2;8;158
+2004;Volkswagen;Jetta;Wagon, Sedan;11760000;4;6;107
+2006;Volkswagen;Jetta;Sedan;11767000;4;2;216
+2012;Volkswagen;Jetta;Sedan;11774000;1;6;288
+2012;Volkswagen;Jetta;Sedan;11781000;4;3;292
+2016;Volkswagen;Jetta;Sedan;11788000;3;5;191
+2017;Volkswagen;Jetta;Sedan;11795000;1;6;205
+2017;Volkswagen;Jetta;Sedan;11802000;1;6;314
+2019;Volkswagen;Jetta;Sedan;11809000;4;4;188
+2020;Volkswagen;Jetta;Sedan;11816000;4;9;183
+2020;Volkswagen;Jetta;Sedan;11823000;1;7;162
+2022;Volkswagen;Jetta;Sedan;11830000;4;1;250
+2022;Volkswagen;Jetta;Sedan;11837000;2;7;222
+2025;Volkswagen;Jetta;Sedan;11844000;3;5;189
+2005;Volkswagen;Jetta (New);Sedan;11851000;3;8;302
+2024;Volkswagen;Jetta (New);Sedan;11858000;4;5;193
+2024;Volkswagen;Jetta (New);Sedan;11865000;2;1;296
+2019;Volkswagen;Jetta III;Sedan;11872000;1;8;311
+2020;Volkswagen;Jetta III;Sedan;11879000;4;6;255
+2012;Volkswagen;Jetta SportWagen;Wagon;11886000;1;1;161
+2014;Volkswagen;Jetta SportWagen;Wagon;11893000;4;2;98
+2001;Volkswagen;New Beetle;Hatchback;11900000;4;9;226
+2001;Volkswagen;New Beetle;Hatchback;11907000;1;6;245
+2002;Volkswagen;New Beetle;Hatchback;11914000;4;9;222
+2002;Volkswagen;New Beetle;Hatchback;11921000;2;1;218
+2003;Volkswagen;New Beetle;Convertible, Hatchback;11928000;4;4;317
+2003;Volkswagen;New Beetle;Convertible, Hatchback;11935000;2;9;107
+2008;Volkswagen;New Beetle;Hatchback, Convertible;11942000;1;3;93
+2008;Volkswagen;New Beetle;Hatchback, Convertible;11949000;2;3;138
+2008;Volkswagen;New Beetle;Hatchback, Convertible;11956000;3;7;257
+2008;Volkswagen;New Beetle;Hatchback, Convertible;11963000;2;6;261
+2009;Volkswagen;New Beetle;Hatchback, Convertible;11970000;4;4;288
+2001;Volkswagen;Passat;Sedan, Wagon;11977000;3;8;223
+2003;Volkswagen;Passat;Wagon, Sedan;11984000;1;9;151
+2004;Volkswagen;Passat;Sedan, Wagon;11991000;4;2;132
+2007;Volkswagen;Passat;Sedan, Wagon;11998000;2;5;298
+2010;Volkswagen;Passat;Sedan, Wagon;12005000;2;4;206
+2014;Volkswagen;Passat;Sedan;12012000;1;7;98
+2015;Volkswagen;Passat;Sedan;12019000;4;9;256
+2015;Volkswagen;Passat;Sedan;12026000;1;6;266
+2016;Volkswagen;Passat;Sedan;12033000;3;5;128
+2016;Volkswagen;Passat;Sedan;12040000;1;4;229
+2017;Volkswagen;Passat;Sedan, Wagon;12047000;4;1;204
+2018;Volkswagen;Passat;Sedan, Wagon;12054000;3;2;307
+2019;Volkswagen;Passat;Sedan, Wagon;12061000;1;7;210
+2025;Volkswagen;Passat;Wagon, Sedan;12068000;1;5;161
+2025;Volkswagen;Passat;Wagon, Sedan;12075000;3;3;102
+2005;Volkswagen;Phaeton;Sedan;12082000;3;9;116
+2006;Volkswagen;Phaeton;Sedan;12089000;1;8;194
+2006;Volkswagen;Phaeton;Sedan;12096000;4;6;117
+2004;Volkswagen;R32;Hatchback;12103000;2;6;300
+2004;Volkswagen;R32;Hatchback;12110000;1;3;319
+2006;Volkswagen;Rabbit;Hatchback;12117000;2;6;254
+2007;Volkswagen;Rabbit;Hatchback;12124000;3;8;265
+2009;Volkswagen;Rabbit;Hatchback;12131000;1;6;105
+2009;Volkswagen;Rabbit;Hatchback;12138000;3;9;98
+2009;Volkswagen;Rabbit;Hatchback;12145000;2;3;214
+2009;Volkswagen;Routan;Van/Minivan;12152000;1;4;252
+2014;Volkswagen;Routan;Van/Minivan;12159000;4;8;209
+2009;Volkswagen;Tiguan;SUV;12166000;4;7;113
+2010;Volkswagen;Tiguan;SUV;12173000;1;4;244
+2012;Volkswagen;Tiguan;SUV;12180000;2;7;150
+2017;Volkswagen;Tiguan;SUV;12187000;3;4;297
+2006;Volkswagen;Touareg;SUV;12194000;4;4;227
+2012;Volkswagen;Touareg;SUV;12201000;1;8;274
+2016;Volkswagen;Touareg;SUV;12208000;2;4;154
+2008;Volkswagen;Touareg 2;SUV;12215000;4;2;147
+2017;Volvo;240;Wagon, Sedan;12222000;3;8;317
+2019;Volvo;850;Wagon, Sedan;12229000;3;8;291
+2020;Volvo;850;Wagon, Sedan;12236000;4;4;245
+2022;Volvo;850;Sedan, Wagon;12243000;4;2;227
+2017;Volvo;940;Sedan, Wagon;12250000;1;6;251
+2019;Volvo;940;Sedan, Wagon;12257000;4;9;135
+2017;Volvo;960;Sedan, Wagon;12264000;2;8;129
+2022;Volvo;960;Sedan, Wagon;12271000;4;5;249
+2010;Volvo;C30;Hatchback;12278000;1;2;319
+2012;Volvo;C30;Hatchback;12285000;1;5;196
+2012;Volvo;C30;Hatchback;12292000;2;1;207
+2013;Volvo;C30;Hatchback;12299000;1;5;111
+2013;Volvo;C30;Hatchback;12306000;3;6;257
+2002;Volvo;C70;Convertible, Coupe;12313000;3;4;235
+2003;Volvo;C70;Convertible;12320000;2;7;94
+2003;Volvo;C70;Convertible;12327000;4;3;230
+2004;Volvo;C70;Convertible;12334000;4;2;291
+2004;Volvo;C70;Convertible;12341000;2;3;191
+2006;Volvo;C70;Convertible;12348000;3;4;109
+2006;Volvo;C70;Convertible;12355000;2;8;274
+2007;Volvo;C70;Convertible;12362000;1;8;202
+2008;Volvo;C70;Convertible;12369000;2;3;184
+2008;Volvo;C70;Convertible;12376000;2;9;131
+2010;Volvo;C70;Convertible;12383000;3;3;113
+2011;Volvo;C70;Convertible;12390000;1;2;119
+2011;Volvo;C70;Convertible;12397000;1;1;149
+2012;Volvo;C70;Convertible;12404000;1;3;317
+2025;Volvo;C70;Coupe, Convertible;12411000;4;7;261
+2025;Volvo;C70;Coupe, Convertible;12418000;3;6;129
+2025;Volvo;C70;Coupe, Convertible;12425000;2;9;239
+2025;Volvo;C70;Coupe, Convertible;12432000;3;9;91
+2001;Volvo;S40;Sedan;12439000;2;7;301
+2001;Volvo;S40;Sedan;12446000;4;5;318
+2002;Volvo;S40;Sedan;12453000;2;9;184
+2004;Volvo;S40;Sedan;12460000;2;8;209
+2005;Volvo;S40;Sedan;12467000;3;2;281
+2005;Volvo;S40;Sedan;12474000;2;4;177
+2007;Volvo;S40;Sedan;12481000;4;2;152
+2010;Volvo;S40;Sedan;12488000;4;3;200
+2010;Volvo;S40;Sedan;12495000;1;6;244
+2011;Volvo;S40;Sedan;12502000;2;9;115
+2025;Volvo;S40;Sedan;12509000;3;3;178
+2004;Volvo;S40 (New);Sedan;12516000;4;9;312
+2004;Volvo;S60;Sedan;12523000;1;5;243
+2008;Volvo;S60;Sedan;12530000;1;3;186
+2011;Volvo;S60;Sedan;12537000;1;6;288
+2012;Volvo;S60;Sedan;12544000;3;1;291
+2012;Volvo;S60;Sedan;12551000;3;2;122
+2012;Volvo;S60;Sedan;12558000;3;7;189
+2013;Volvo;S60;Sedan;12565000;2;3;223
+2014;Volvo;S60;Sedan;12572000;2;7;237
+2019;Volvo;S60;Sedan;12579000;4;7;125
+2002;Volvo;S80;Sedan;12586000;1;1;148
+2003;Volvo;S80;Sedan;12593000;4;9;105
+2005;Volvo;S80;Sedan;12600000;1;9;140
+2006;Volvo;S80;Sedan;12607000;1;2;281
+2007;Volvo;S80;Sedan;12614000;1;9;145
+2011;Volvo;S80;Sedan;12621000;2;8;254
+2014;Volvo;S80;Sedan;12628000;3;6;187
+2016;Volvo;S80;Sedan;12635000;2;3;188
+2019;Volvo;S90;Sedan;12642000;4;3;136
+2006;Volvo;V50;Wagon;12649000;3;7;232
+2006;Volvo;V50;Wagon;12656000;1;4;288
+2007;Volvo;V50;Wagon;12663000;3;8;90
+2011;Volvo;V50;Wagon;12670000;1;8;274
+2015;Volvo;V60;Wagon;12677000;3;4;153
+2016;Volvo;V60;Wagon;12684000;1;9;165
+2001;Volvo;V70;Wagon;12691000;4;6;205
+2007;Volvo;V70;Wagon;12698000;3;6;237
+2010;Volvo;V70;Wagon;12705000;1;1;102
+2023;Volvo;V70;Wagon;12712000;2;9;267
+2025;Volvo;V70;Wagon;12719000;2;3;144
+2017;Volvo;V90;Wagon;12726000;1;8;237
+2019;Volvo;V90;Wagon;12733000;3;9;125
+2019;Volvo;V90;Wagon;12740000;3;1;199
+2019;Volvo;V90;Wagon;12747000;1;6;252
+2023;Volvo;V90;Wagon;12754000;2;6;203
+2019;Volvo;XC40;SUV;12761000;4;2;188
+2011;Volvo;XC60;SUV;12768000;4;7;175
+2012;Volvo;XC60;SUV;12775000;2;8;293
+2015;Volvo;XC60;SUV;12782000;2;3;319
+2017;Volvo;XC60;SUV;12789000;2;2;177
+2007;Volvo;XC70;Wagon;12796000;4;4;304
+2007;Volvo;XC70;Wagon;12803000;2;6;149
+2007;Volvo;XC70;Wagon;12810000;3;8;206
+2010;Volvo;XC70;Wagon;12817000;1;8;207
+2010;Volvo;XC70;Wagon;12824000;4;8;299
+2011;Volvo;XC70;Wagon;12831000;3;4;164
+2012;Volvo;XC70;Wagon;12838000;4;2;169
+2012;Volvo;XC70;Wagon;12845000;4;7;283
+2015;Volvo;XC70;Wagon;12852000;4;7;227
+2015;Volvo;XC70;Wagon;12859000;2;5;248
+2003;Volvo;XC90;SUV;12866000;2;7;199
+2004;Volvo;XC90;SUV;12873000;1;6;267
+2007;Volvo;XC90;SUV;12880000;1;1;244
+2007;Volvo;XC90;SUV;12887000;3;8;105
+2008;Volvo;XC90;SUV;12894000;2;1;171
+2010;Volvo;XC90;SUV;12901000;3;2;221
+2017;Volvo;XC90;SUV;12908000;2;8;232
+2018;Volvo;XC90;SUV;12915000;3;9;98
+2019;Volvo;XC90;SUV2020;12922000;3;9;215
